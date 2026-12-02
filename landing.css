@@ -1,0 +1,53 @@
+/* siliconwat.com landing boards (A775(c), "Thus have I heard"); the frame is demo.siliconwat.org's. Layered over board.css; generated into
+   landing.css by build-landing.py. The hero is the scene: a night (or dawn) that stays fixed in both themes, because it pictures something. */
+.hero{position:relative;margin:0 -20px;padding:0 20px 20px;background:#15110d;color:#f6f1e4}
+.hero.dawn{background:#f3c9a6;color:#2b2030}
+.hero header .wm{color:inherit}
+.hero .seg{border-color:color-mix(in oklab,currentColor 30%,transparent)}
+.hero .seg span{color:color-mix(in oklab,currentColor 72%,transparent)}
+.hero .seg span.on{background:currentColor}
+.hero .seg span.on b{color:#15110d;font-weight:500}
+.hero.dawn .seg span.on b{color:#f3c9a6}
+.hero .sharebtn{border-color:color-mix(in oklab,currentColor 30%,transparent);color:inherit}
+.scene{display:block;margin:0 -20px;width:390px;height:auto}
+.cap1{font-size:22px;line-height:1.3;font-weight:600;letter-spacing:-.01em;margin:4px 0 6px}
+.km .cap1{font-size:19px;line-height:1.65;letter-spacing:0}
+.cap2{font-size:14.5px;margin:0;opacity:.74}
+.drawn{display:inline-block;font-family:var(--font-mono);font-size:10px;letter-spacing:.05em;opacity:.6;
+  border:1px dashed color-mix(in oklab,currentColor 45%,transparent);border-radius:999px;padding:2px 9px;margin:12px 0 0}
+.cue{display:block;text-align:center;font-size:12px;opacity:.55;margin-top:16px}
+.wh{font-size:19px;margin:26px 0 4px}
+.km .wh{font-size:18px;line-height:1.6}
+.card .chip{display:inline-block;font-family:var(--font-mono);font-size:10.5px;border:1px solid var(--line-strong);
+  border-radius:999px;padding:1px 8px;color:var(--ink-dim);margin:10px 0 0}
+.card .go{display:block;font-size:13.5px;font-weight:600;color:var(--accent);margin-top:10px}
+.card .url{display:block;font-family:var(--font-mono);font-size:11px;color:var(--ink-faint);margin-top:2px;overflow-wrap:anywhere}
+.card blockquote{margin:0 0 8px;color:var(--ink);font-size:14px;line-height:1.55;border-left:3px solid var(--edge);padding-left:10px}
+.jewel{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.jewel:first-of-type{border-top:0}
+.jewel b{font-size:15px}
+.jewel span{font-family:var(--font-mono);font-size:12px;color:var(--ink-dim);text-align:right}
+.jewel.here span{color:var(--accent)}
+.about{display:block;font-weight:600;color:var(--accent);margin:14px 0 0}
+.lfoot{border-top:1px solid var(--line);margin-top:22px;padding-top:14px;font-size:12.5px;color:var(--ink-dim)}
+.lfoot p{margin:0 0 6px}
+.lfoot .who{color:var(--ink);font-size:13px}
+.lfoot a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.lfoot .row2{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:8px}
+/* the desktop hero: words left, the scene right */
+.desk .hero{margin:0 -64px;padding:0 64px 40px}
+.desk .split{display:grid;grid-template-columns:420px 1fr;gap:40px;align-items:center}
+.desk .split .scene{margin:0;width:auto;height:640px;justify-self:end}
+.desk .cap1{font-size:38px;line-height:1.15}
+.desk .cap2{font-size:17px}
+/* siliconwat.com only: the finder card's small line above its title, the canon quotes, their citations */
+.card .kick{display:block;font-family:var(--font-mono);font-size:11px;letter-spacing:.04em;color:var(--ink-dim);margin:0 0 2px}
+.card .url.plain{color:var(--ink-dim)}
+.quote{margin:14px 0 4px;padding:0 0 0 12px;border-left:2px solid color-mix(in oklab,currentColor 40%,transparent)}
+.quote .pali{font-style:italic;font-size:14.5px;margin:0 0 6px;opacity:.85}
+.km .quote .pali{font-style:normal;font-size:15px;line-height:1.7}
+.quote .tr{font-size:16px;line-height:1.5;margin:0}
+.km .quote .tr{font-size:15.5px;line-height:1.75}
+.quote .src{display:block;font-family:var(--font-mono);font-size:10.5px;opacity:.7;margin-top:6px;line-height:1.5}
+.not{display:block;font-size:14px;font-weight:600;margin:12px 0 0;opacity:.95}
+.hero .cap2 + .cap2{margin-top:6px}

@@ -1,2 +1,4 @@
 __pycache__/
 _measure.html
+# the private refusals for build-landing.py: never committed (a copy of demo.siliconwat.org's, plus the landing's)
+barred.local.txt

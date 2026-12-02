@@ -1,5 +1,21 @@
 # demo.siliconwat.com
 
+Two surfaces' drawings, one tab each on the wall:
+
+**The `siliconwat.com` landing** (tab *the landing*, `build-landing.py`, 2026-12-02): *Thus have I heard*, the teaching passed on, as
+four steps of one scroll. A bundle of palm-leaf manuscripts untied beside a clay reading lamp, its first leaf incised with the Pāli words that
+open most of the suttas; the Buddhist Institute's printed volumes, 110 in three baskets; one volume open, a printed page facing the same
+opening typed, one line lit; the three baskets at first light, with the Buddha's words that the teaching is the teacher after him. Each
+step on a phone in English and Khmer, step 1 on a computer, steps 3–4 in dark. Drawn flat here; the page itself will be 3D. The header
+title is *Buddha AI ℠*, and the first view says it is not the Buddha.
+- **Real:** every line of the canon on these boards, quoted as typed in the CC0 transcription (Pāli and Khmer, the Buddhist Institute
+  edition; the English of DN 16 is Bhikkhu Sujato's, SuttaCentral, CC0). **Never drawn:** a Buddha image, any figure, a bot, a seat, an
+  altar, a halo, a wheel, a stupa, or an offering (the lamp is a reading lamp beside the leaves).
+- Rebuild: `python3 build-boards.py && python3 build-landing.py`, then `measure.py` and both again (below). Each generator keeps the
+  other's page in `canvas.json`. Private refusals live in a gitignored `barred.local.txt`; without it the build says so.
+
+**The finder**, now served at `buddha.siliconwat.com` (tab *the finder*), below.
+
 Drawings of `siliconwat.com` v1, **the finder**: a free page where a person asks in their own words, in Khmer or English, and
 sees the typed pages of the Khmer Tipiṭaka (the Buddhist Institute edition, 1927–69) that may answer, with the lines
 highlighted. It writes no answers of its own. Every screen is drawn on a phone in English and Khmer, with two desktop
@@ -26,7 +42,7 @@ searches nothing: one fixed example (anger) and one no-close-match example (smar
 
 ```sh
 python3 pick-passages.py           # only when the quoted pages change (reads the released dataset)
-python3 -m http.server 8333 &      # measure.py reads the boards over HTTP
+python3 -m http.server 8333 --bind 127.0.0.1 &   # measure.py reads the boards over HTTP (127.0.0.1, never localhost)
 python3 build-boards.py            # the boards + board.css + canvas.json, from the brand layer
 python3 measure.py                 # each board's real height → heights.json
 python3 build-boards.py            # again, so canvas.json carries the measured heights

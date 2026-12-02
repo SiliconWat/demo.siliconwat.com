@@ -1,11 +1,114 @@
 {
  "pages": [
   {
+   "id": "landing",
+   "name": "siliconwat.com · the landing"
+  },
+  {
    "id": "finder",
-   "name": "siliconwat.com · the finder"
+   "name": "buddha.siliconwat.com · the finder"
   }
  ],
  "artboards": [
+  {
+   "file": "L1.html",
+   "page": "landing",
+   "title": "1 · Thus have I heard: the palm leaves, English, phone",
+   "w": 390,
+   "h": 914,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "L1Km.html",
+   "page": "landing",
+   "title": "1 · Thus have I heard: the palm leaves, Khmer, phone",
+   "w": 390,
+   "h": 938,
+   "x": 0,
+   "y": 1977
+  },
+  {
+   "file": "L2.html",
+   "page": "landing",
+   "title": "2 · The printed volumes, in three baskets, English, phone",
+   "w": 390,
+   "h": 844,
+   "x": 470,
+   "y": 0
+  },
+  {
+   "file": "L2Km.html",
+   "page": "landing",
+   "title": "2 · The printed volumes, in three baskets, Khmer, phone",
+   "w": 390,
+   "h": 865,
+   "x": 470,
+   "y": 1977
+  },
+  {
+   "file": "L3.html",
+   "page": "landing",
+   "title": "3 · The page typed, one line lit, and the cards, English, phone",
+   "w": 390,
+   "h": 1817,
+   "x": 940,
+   "y": 0
+  },
+  {
+   "file": "L3Km.html",
+   "page": "landing",
+   "title": "3 · The page typed, one line lit, and the cards, Khmer, phone",
+   "w": 390,
+   "h": 1955,
+   "x": 940,
+   "y": 1977
+  },
+  {
+   "file": "L4.html",
+   "page": "landing",
+   "title": "4 · First light, the Buddha's last words, the Three Jewels, the footer, English, phone",
+   "w": 390,
+   "h": 1208,
+   "x": 1410,
+   "y": 0
+  },
+  {
+   "file": "L4Km.html",
+   "page": "landing",
+   "title": "4 · First light, the Buddha's last words, the Three Jewels, the footer, Khmer, phone",
+   "w": 390,
+   "h": 1270,
+   "x": 1410,
+   "y": 1977
+  },
+  {
+   "file": "LD1.html",
+   "page": "landing",
+   "title": "1 · Thus have I heard, English, desktop",
+   "w": 1280,
+   "h": 800,
+   "x": 0,
+   "y": 4092
+  },
+  {
+   "file": "L3Dark.html",
+   "page": "landing",
+   "title": "3 · The page typed and the cards, dark pass, English, phone",
+   "w": 390,
+   "h": 1817,
+   "x": 1360,
+   "y": 4092
+  },
+  {
+   "file": "L4Dark.html",
+   "page": "landing",
+   "title": "4 · First light, the Three Jewels and the footer, dark pass, English, phone",
+   "w": 390,
+   "h": 1208,
+   "x": 1830,
+   "y": 4092
+  },
   {
    "file": "S1.html",
    "page": "finder",
@@ -207,7 +310,7 @@
  ],
  "annotations": [],
  "launch": {
-  "page": "finder",
+  "page": "landing",
   "view": "canvas"
  }
 }

@@ -406,8 +406,8 @@ def main():
     hpath = os.path.join(HERE, "heights.json")
     hts = json.load(io.open(hpath)) if os.path.exists(hpath) else {}
     hh = lambda f, base=H: max(base, int(hts.get(f, base)))
-    tall = lambda sfx: max([H] + [int(v) for k, v in hts.items() if k.endswith(sfx) and not k.startswith("D")])
-    pages = [{"id": "finder", "name": "siliconwat.com · the finder"}]
+    tall = lambda sfx: max([H] + [int(v) for k, v in hts.items() if k.endswith(sfx) and k.startswith("S")])  # the finder's own boards only
+    pages = [{"id": "finder", "name": "buddha.siliconwat.com · the finder"}]  # served there since 2026-12-02 (A775(c))
     boards = []
     y_km = tall(".html") + 160
     for i, (sid, title, render) in enumerate(SCREENS):
@@ -416,7 +416,7 @@ def main():
             io.open(os.path.join(HERE, f), "w", encoding="utf-8").write(page(sid, render, lang).replace("@CSSV@", cssv))
             boards.append({"file": f, "page": "finder", "title": "%s · %s, %s, phone" % (sid, title, "English" if lang == "en" else "Khmer"),
                            "w": W, "h": hh(f), "x": i * (W + 80), "y": y})
-    y3 = y_km + max([H] + [int(v) for k, v in hts.items() if k.endswith("Km.html")]) + 160
+    y3 = y_km + max([H] + [int(v) for k, v in hts.items() if k.endswith("Km.html") and k.startswith("S")]) + 160
     x = 0
     for f, sid, render, title, dark, desk in (("D1.html", "1", D1, "1 · The finder, English, desktop", False, True),
                                                ("D2.html", "2", D2, "2 · Results beside the page, English, desktop", False, True),
@@ -426,7 +426,13 @@ def main():
         w = DW if desk else W
         boards.append({"file": f, "page": "finder", "title": title, "w": w, "h": hh(f, DH if desk else H), "x": x, "y": y3})
         x += w + 80
-    canvas = {"pages": pages, "artboards": boards, "annotations": [], "launch": {"page": "finder", "view": "canvas"}}
+    # keep every OTHER page's boards (the landing's, written by build-landing.py): this file owns the finder's only
+    cpath = os.path.join(HERE, "canvas.json")
+    old = json.load(io.open(cpath, encoding="utf-8")) if os.path.exists(cpath) else {"pages": [], "artboards": []}
+    pages = [p for p in old["pages"] if p["id"] != "finder"] + pages
+    boards = [a for a in old["artboards"] if a["page"] != "finder"] + boards
+    launch = old.get("launch") if any(p["id"] == (old.get("launch") or {}).get("page") for p in pages) else {"page": "finder", "view": "canvas"}
+    canvas = {"pages": pages, "artboards": boards, "annotations": [], "launch": launch}
     io.open(os.path.join(HERE, "canvas.json"), "w", encoding="utf-8").write(json.dumps(canvas, ensure_ascii=False, indent=1))
     print("%d artboards written · board.css v=%s" % (len(boards), cssv))
 
