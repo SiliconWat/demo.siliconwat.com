@@ -272,8 +272,9 @@ COPY = {
     "cap1b": ("Most of the suttas, the Buddha's discourses, open with these words: the teaching was heard, remembered and passed on.",
               "សូត្រភាគច្រើន ដែលជាព្រះធម្មទេសនារបស់ព្រះពុទ្ធ ចាប់ផ្តើមដោយពាក្យទាំងនេះ៖ ព្រះធម៌ត្រូវបានស្តាប់ ចងចាំ ហើយបន្តតៗគ្នាមក។"),
     # the condition of the offering ruling (12/02), with the header naming Buddha AI: said in the FIRST view
-    "not": ("Buddha AI ℠ is not the Buddha. It is a design for finding what the teaching says.",
-            "Buddha AI ℠ មិនមែនជាព្រះពុទ្ធទេ។ វាជាការរចនាមួយ សម្រាប់ស្វែងរកអ្វីដែលព្រះធម៌បង្រៀន។"),
+    # ⛔ no ℠ in this sentence (founder 2026-12-02: "Remove ℠ from “Buddha AI ℠ is not the Buddha. …”"); the header keeps its mark
+    "not": ("Buddha AI is not the Buddha. It is a design for finding what the teaching says.",
+            "Buddha AI មិនមែនជាព្រះពុទ្ធទេ។ វាជាការរចនាមួយ សម្រាប់ស្វែងរកអ្វីដែលព្រះធម៌បង្រៀន។"),
     "lab2": ("The leaves become printed books: the volumes of the Buddhist Institute's edition on two long shelves, in three baskets, lit by the same lamp",
              "ស្លឹករឹតក្លាយជាសៀវភៅបោះពុម្ព៖ ភាគនានានៃការបោះពុម្ពរបស់ពុទ្ធសាសនបណ្ឌិត្យ លើធ្នើវែងពីរ ជាបិដកបី បំភ្លឺដោយចង្កៀងដដែល"),
     "cap2a": ("In Phnom Penh, from 1927 to 1969, the Buddhist Institute printed the canon in Pāli and Khmer, in 110 volumes.",
@@ -470,8 +471,9 @@ def proto(scene_js, scene_v, css):
     assert B.EMBLEM_SIG not in body, "landing.html: the B-Emblem path is in a Silicon Wat page"
     # the offering ruling's condition, with Buddha AI in the header: said in the FIRST view, in both languages
     first = textof(re.search(r'<section class="beat" data-beat="0">.*?</section>', body, re.S).group(0))
-    for must in (r"Buddha AI ℠ is not the Buddha", r"Buddha AI ℠ មិនមែនជាព្រះពុទ្ធទេ"):  # fixed phrases, never read back from COPY
+    for must in (r"Buddha AI is not the Buddha", r"Buddha AI មិនមែនជាព្រះពុទ្ធទេ"):  # fixed phrases, never read back from COPY
         assert re.search(must, first), "landing.html: the first view (beat 0) must say %r" % must
+    assert not re.search(r"Buddha AI\s*℠\s*(is not|មិនមែន)", first), "landing.html: the not-line carries ℠ (founder 2026-12-02: removed)"
     # the one line of text drawn into the canvas is quoted in the HTML, in the same first view
     assert EVAM[1] in first, "landing.html: the incised words are not in the first view's HTML"
     hrefs = set(re.findall(r'href="([^"]*)"', body))
@@ -552,6 +554,7 @@ def page(sid, render, lang, dark=False, desk=False):
         assert not re.search(r"[ក-៿]", re.sub(r"<svg.*?</svg>", "", body, flags=re.S).replace("ខ្មែរ", "")), "L%s/en: Khmer outside the toggle" % sid
     if sid == "1":  # the offering ruling's condition, with Buddha AI in the header: said in the FIRST view
         assert re.search(r"is not the Buddha|មិនមែនជាព្រះពុទ្ធ", plain), "L1/%s: the first view must say Buddha AI is not the Buddha" % lang
+        assert not re.search(r"Buddha AI\s*℠\s*(is not|មិនមែន)", plain), "L1/%s: the not-line carries ℠ (founder 2026-12-02: removed)" % lang
     band = "Khmer: our draft, not yet reviewed · ភាសាខ្មែរ៖ សេចក្តីព្រាងរបស់យើង មិនទាន់បានពិនិត្យ" if km else ""
     cls = " ".join(c for c in (lang, "dark" if dark else "", "desk" if desk else "") if c)
     return """<!doctype html>
