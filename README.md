@@ -13,6 +13,19 @@ title is *Buddha AI ℠*, and the first view says it is not the Buddha.
   altar, a halo, a wheel, a stupa, or an offering (the lamp is a reading lamp beside the leaves).
 - Rebuild: `python3 build-boards.py && python3 build-landing.py`, then `measure.py` and both again (below). Each generator keeps the
   other's page in `canvas.json`. Private refusals live in a gitignored `barred.local.txt`; without it the build says so.
+- **The prototype** (`landing.html`, phase 3, the front door's first *Start here*) scrolls one camera through the same four steps in 3D,
+  built in code (`landing-scene.src.js`, three.js 0.187.0, every shape generated, nothing downloaded; the incised words are drawn in the
+  page's own Noto Serif Khmer and are quoted in its HTML). `build-landing.py` writes the page; the scene is bundled into
+  `landing-scene.js` outside the repo's folder, so no `node_modules` lands here:
+
+  ```sh
+  B=$(mktemp -d) && (cd $B && npm init -y >/dev/null && npm i three@0.187.0 esbuild@0.25)
+  NODE_PATH=$B/node_modules $B/node_modules/.bin/esbuild landing-scene.src.js --bundle --minify --format=esm --target=es2020,safari16 --outfile=landing-scene.js
+  python3 build-landing.py && python3 build-index.py && python3 build-og.py og-landing.png
+  ```
+
+  `?debug` shows the scroll position, frame rate and frame time; `?stills` shows the four drawn stills instead of the 3D (what reduced
+  motion, Save-Data and no WebGL2 get); `?beat=N` jumps to step N; `?lang=km` opens in Khmer.
 
 **The finder**, which moves to `buddha.siliconwat.com` at its launch (nothing is served there yet; tab *the finder*), below.
 
@@ -52,7 +65,8 @@ python3 build-og.py && python3 build-icons.py     # the link-preview card, the i
 node scripts/check-brand.mjs       # the vendored brand layer still matches brand.lock
 ```
 
-⛔ Never hand-edit a generated file (`*.html`, `board.css`, `canvas.json`, `heights.json`, the icons, `og.png`).
+⛔ Never hand-edit a generated file (`*.html`, `board.css`, `landing.css`, `canvas.json`, `heights.json`, the icons, `og.png`, `og-finder.png`,
+`og-landing.png`, `landing-scene.js`).
 
 ## What the build refuses
 

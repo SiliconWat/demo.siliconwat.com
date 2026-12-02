@@ -18,6 +18,9 @@ of the canon is quoted as TYPED in the Buddhist Institute's CC0 transcription (n
 the canon is Bhikkhu Sujato's (SuttaCentral, CC0), never ours. Every board's rendered text is checked against everything
 build-boards.py refuses, plus BARRED below, plus barred.local.txt if this machine has one (gitignored). The Khmer of our own
 sentences is OURS and UNREVIEWED; every Khmer board says so.
+
+Phase 3: proto() writes landing.html, ONE page that scrolls a camera through landing-scene.js (bundled per the README) over the
+same words; its ?stills ARE the four drawings above. The same refusals run on its text, its labels and its link-preview text.
 """
 import hashlib, importlib.util, io, json, os, re
 from brand import fill
@@ -396,6 +399,142 @@ def keep(km):
     return re.sub(r"([ក-៿]+ៗ)", r'<span style="white-space:nowrap">\1</span>', km)
 
 
+def tt(en, km):
+    return '<span class="t-en">%s</span><span class="t-km" lang="km">%s</span>' % (en, keep(km))
+
+
+def proto_cards():
+    out = []
+    for kind, kick, title, body, chip, gowords, url, live in CARDS:
+        k = '<span class="kick">%s</span>' % tt(*kick) if kick else ""
+        if gowords and live:  # only the two cards whose page is live link out; the finder's address stays plain text (A708)
+            go = '<a class="go" href="https://%s">%s</a><span class="url">%s</span>' % (url, tt(*gowords), url)
+        elif gowords:
+            go = '<span class="go">%s</span><span class="url">%s</span>' % (tt(*gowords), url)
+        else:
+            go = '<span class="url plain">%s</span>' % url
+        out.append('<div class="card">%s%s<h3>%s</h3><p>%s</p><span class="chip">%s</span>%s</div>' % (spot(kind), k, tt(*title), tt(*body), tt(*chip), go))
+    return "".join(out)
+
+
+# ── phase 3: the prototype, ONE page that scrolls through the 3D scene (landing.html) ───────────────────────────────────
+PROTO_TITLE = "siliconwat.com: the landing, a prototype"
+PROTO_DESC = ("“Thus have I heard.” The Khmer Tipiṭaka, from palm leaves to printed volumes to the typed page. Buddha AI is not the Buddha: "
+              "a design for finding what the teaching says. A prototype of the siliconwat.com landing, in English and Khmer.")
+PROTO_OG = "“Thus have I heard.” From palm leaves to the typed page: scroll through it in 3D. A prototype, in English and Khmer."
+PROTO_OG_ALT = "A drawing at night: a bundle of palm-leaf manuscripts, untied, beside a small clay reading lamp; on the first leaf, the Pāli words evamme sutaṃ."
+# the footer's own line: scoped to the PAGE, because a card on it links a typed text that does exist
+PROTO_LINE = ("A prototype on the drawings site: it charges nobody, and this landing is not built yet.",
+              "គំរូសាកល្បង នៅលើគេហទំព័រគំនូរ៖ មិនគិតប្រាក់នរណាទេ ហើយទំព័រដើមនេះ មិនទាន់ត្រូវបានសាងសង់នៅឡើយទេ។")
+# every place the page may link: the two live cards, the other two jewels, the founder line's two sites, its own scene
+HREFS = {"https://thonly.org/research/buddha-ai-living-tipitaka", "https://huggingface.co/datasets/siliconwat/khmer-tipitaka-transcription",
+         "https://siliconwat.dev", "https://siliconwat.org", "https://thonly.org", "https://missaquarius.com"}
+
+
+def proto(scene_js, scene_v, css):
+    stills = [leaves_svg(label=COPY["lab1"][0], p="p1"), shelf_svg(label=COPY["lab2"][0], p="p2"),
+              page_svg(label=COPY["lab3"][0], p="p3"), dawn_svg(label=COPY["lab4"][0], p="p4")]
+
+    def beat(i, inner, dawn=False):
+        return ('<section class="beat%s" data-beat="%d"><figure class="still">%s</figure><div class="cap">%s</div></section>'
+                % (" dawn" if dawn else "", i, stills[i], inner))
+    b0 = ('<p class="cap1">%s</p><span class="not">%s</span><p class="cap2">%s</p><p class="cap2">%s</p><span class="cue">%s ↓</span>'
+          % (tt(*COPY["cap1a"]), tt(*COPY["not"]), tt(*COPY["src1"]), tt(*COPY["cap1b"]), tt(*COPY["scroll"])))
+    b1 = '<p class="cap1">%s</p><p class="cap2">%s</p>' % (tt(*COPY["cap2a"]), tt(*COPY["cap2b"]))
+    b2 = '<p class="cap1">%s</p><p class="cap2">%s</p>' % (tt(*COPY["cap3a"]), tt(*COPY["cap3b"]))
+    b3 = '%s<p class="cap2">%s</p>' % (quote(tt), tt(*COPY["cap4b"]))
+    jewels = "".join('<%s class="jewel%s"%s><b>%s</b><span>%s</span></%s>' % ("a" if href else "div", " here" if here else "", ' href="%s"' % href if href else "",
+                                                                         tt(*name), tt(*where), "a" if href else "div")
+                     for name, where, href, here in JEWELS)
+    themes = "".join('<button type="button" data-theme="%s"><b>%s</b></button>' % (k, tt(en, km)) for k, en, km in
+                     zip(("system", "light", "dark"), COPY["themes"][0], COPY["themes"][1]))
+    body = ('<header class="bar"><span class="wm">Buddha AI ℠</span><span class="hr"><span class="seg"><button type="button" data-lang="en"><b>EN</b></button>'
+            '<button type="button" data-lang="km"><b>ខ្មែរ</b></button></span><button type="button" class="icon" id="share" aria-label="Share">%s</button></span>'
+            '<div class="draft">Khmer: our draft, not yet reviewed · ភាសាខ្មែរ៖ សេចក្តីព្រាងរបស់យើង មិនទាន់បានពិនិត្យ</div></header>'
+            '<main>%s%s%s<section class="panel"><h2>%s</h2>%s</section>%s'
+            '<section class="panel"><h2>%s</h2><p class="lead">%s</p>%s<span class="about">%s →</span></section>'
+            '<footer class="panel"><p>%s</p><p>%s</p><div class="row2"><span class="who">%s</span><span class="seg">%s</span></div>'
+            '<p class="proto">%s</p></footer></main><div id="toast" hidden>%s</div>'
+            % (SHARE, beat(0, b0), beat(1, b1), beat(2, b2), tt(*COPY["work"]), proto_cards(), beat(3, b3, dawn=True),
+               tt(*COPY["jewels"]), tt(*COPY["jewels1"]), jewels, tt(*COPY["about"]), tt(*COPY["operated"]), tt(*COPY["visits"]),
+               tt(*COPY["founder"]), themes, tt(*PROTO_LINE), tt("Link copied", "បានចម្លងតំណ")))
+    body = body.replace("℠", '<span class="sm">℠</span>')
+    textof = lambda h: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"<(svg|script|style)\b.*?</\1>", " ", h, flags=re.S)))
+    plain = textof(body)
+    labels = " ".join(re.findall(r'aria-label="([^"]*)"', body))
+    head = " ".join((PROTO_TITLE, PROTO_DESC, PROTO_OG, PROTO_OG_ALT))
+    for pat in BARRED + [r"ធនាគារ"]:
+        for where, text in (("text", plain), ("label", labels), ("head", head)):
+            assert not re.search(pat, text, re.I), "landing.html: barred %r in the %s" % (pat, where)
+    assert not re.search(r"\d\s*%|[០-៩]\s*%", plain), "landing.html: a percentage"
+    assert B.EMBLEM_SIG not in body, "landing.html: the B-Emblem path is in a Silicon Wat page"
+    # the offering ruling's condition, with Buddha AI in the header: said in the FIRST view, in both languages
+    first = textof(re.search(r'<section class="beat" data-beat="0">.*?</section>', body, re.S).group(0))
+    for must in (r"Buddha AI ℠ is not the Buddha", r"Buddha AI ℠ មិនមែនជាព្រះពុទ្ធទេ"):  # fixed phrases, never read back from COPY
+        assert re.search(must, first), "landing.html: the first view (beat 0) must say %r" % must
+    # the one line of text drawn into the canvas is quoted in the HTML, in the same first view
+    assert EVAM[1] in first, "landing.html: the incised words are not in the first view's HTML"
+    hrefs = set(re.findall(r'href="([^"]*)"', body))
+    assert hrefs <= HREFS, "landing.html: a link outside the allowlist: %s" % sorted(hrefs - HREFS)
+    assert not any("buddha.siliconwat.com" in h for h in hrefs), "landing.html: the finder is linked before its launch (A708)"
+    js = r"""(function(){var root=document.documentElement;
+function pressed(sel,key,v){document.querySelectorAll(sel).forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset[key]===v))})}
+function setLang(l){root.classList.toggle('km',l==='km');root.classList.toggle('en',l!=='km');root.lang=l==='km'?'km':'en';pressed('[data-lang]','lang',l)}
+var lq=location.search.match(/[?&]lang=(en|km)\b/),l=lq?lq[1]:null;if(!l){try{l=localStorage.getItem('sw-lang')}catch(e){}}
+if(!l&&/^km\b/i.test(navigator.language||''))l='km';
+if(!l){try{l=Intl.DateTimeFormat().resolvedOptions().timeZone==='Asia/Phnom_Penh'?'km':'en'}catch(e){l='en'}}
+setLang(l);
+document.querySelectorAll('[data-lang]').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.lang);try{localStorage.setItem('sw-lang',b.dataset.lang)}catch(e){}dispatchEvent(new Event('resize'))})});
+function setTheme(m){root.classList.remove('t-system','t-light','t-dark');root.classList.add('t-'+m);pressed('[data-theme]','theme',m)}
+var m='system';try{m=localStorage.getItem('sw-theme')||'system'}catch(e){}
+setTheme(m);
+document.querySelectorAll('[data-theme]').forEach(function(b){b.addEventListener('click',function(){setTheme(b.dataset.theme);try{localStorage.setItem('sw-theme',b.dataset.theme)}catch(e){}})});
+document.getElementById('share').addEventListener('click',async function(){var url=location.href.split('?')[0];
+try{if(navigator.share){await navigator.share({title:document.title,url:url});return}}catch(e){if(e&&e.name==='AbortError')return}
+try{await navigator.clipboard.writeText(url);var t=document.getElementById('toast');t.hidden=false;setTimeout(function(){t.hidden=true},2200)}catch(e){window.prompt('',url)}});
+var bm=location.search.match(/[?&]beat=(\d)/);
+if(bm){var go=function(){var el=document.querySelector('[data-beat="'+bm[1]+'"]');if(el){el.scrollIntoView();dispatchEvent(new Event('scroll'))}};
+addEventListener('load',go);if(document.fonts)document.fonts.ready.then(function(){setTimeout(go,50)})}
+})();"""
+    colors = json.dumps(dict(__import__("brand").SCENE), ensure_ascii=False)
+    words = json.dumps({"incised": EVAM[1]}, ensure_ascii=False)
+    doc = """<!doctype html>
+<html lang="en" class="en t-system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="googlebot" content="noindex,nofollow"><meta name="bingbot" content="noindex,nofollow">
+<meta name="slurp" content="noindex,nofollow"><meta name="yandex" content="noindex,nofollow">
+<title>%s</title>
+<meta name="description" content="%s">
+<meta property="og:type" content="website"><meta property="og:site_name" content="demo.siliconwat.com">
+<meta property="og:title" content="%s">
+<meta property="og:description" content="%s">
+<meta property="og:url" content="https://demo.siliconwat.com/landing.html">
+<meta property="og:image" content="https://demo.siliconwat.com/og-landing.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="%s">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://demo.siliconwat.com/og-landing.png">
+<meta name="theme-color" content="@NIGHT@">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<style>[hidden]{display:none!important}</style>
+%s
+<style>%s</style>
+<script src="./analytics.js"></script>
+<script type="application/json" id="scene-colors">%s</script>
+<script type="application/json" id="scene-words">%s</script>
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+%s
+<script>%s</script>
+<script type="module" src="%s?v=%s"></script>
+</body>
+</html>
+""" % (PROTO_TITLE, PROTO_DESC, PROTO_TITLE, PROTO_OG, PROTO_OG_ALT, B.FONTS, css, colors, words, fill(body), js, scene_js, scene_v)
+    assert 'name="robots"' not in doc, "landing.html: search is excluded by named crawler only, never name=robots"
+    return fill(doc)
+
+
 def page(sid, render, lang, dark=False, desk=False):
     km = lang == "km"
     t = (lambda e, k: keep(k) if isinstance(k, str) else k) if km else (lambda e, k: e)
@@ -465,6 +604,15 @@ def main():
         w = DW if desk else W
         boards.append({"file": f, "page": PAGE, "title": title, "w": w, "h": hh(f, DH if desk else H), "x": x, "y": y3})
         x += w + 80
+    # the prototype (phase 3): one page, the scene bundled beside it (README); its stills ARE the drawings above
+    pcss = fill(io.open(os.path.join(HERE, "landing-proto.base.css"), encoding="utf-8").read())
+    sjs = os.path.join(HERE, "landing-scene.js")
+    if os.path.exists(sjs):
+        sv = hashlib.sha256(io.open(sjs, "rb").read()).hexdigest()[:8]
+        io.open(os.path.join(HERE, "landing.html"), "w", encoding="utf-8").write(proto("landing-scene.js", sv, pcss))
+        print("landing.html written (scene v=%s)" % sv)
+    else:
+        print("landing.html NOT written: landing-scene.js is missing; bundle it first (README)")
     # MERGE: keep the finder's page and boards (build-boards.py owns them); the landing is siliconwat.com's front, so it comes first
     cpath = os.path.join(HERE, "canvas.json")
     old = json.load(io.open(cpath, encoding="utf-8")) if os.path.exists(cpath) else {"pages": [], "artboards": []}

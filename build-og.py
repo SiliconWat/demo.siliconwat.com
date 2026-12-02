@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Render the Open Graph link-preview cards to PNG.
 
-    python3 build-og.py     ->  og.png
+    python3 build-og.py                   ->  og.png, og-finder.png, og-landing.png
+    python3 build-og.py og-landing.png    ->  only that card
 
 Both are 1200x630, the size every platform crops from. They are rendered by
 headless Chrome from the same tokens, fonts and emblem path the site uses, so a
@@ -49,7 +50,20 @@ SHELL = """<!doctype html><html><head><meta charset="utf-8">
 </body></html>"""
 
 
+import importlib.util as _ilu
+_sp = _ilu.spec_from_file_location("landing", os.path.join(HERE, "build-landing.py")); _L = _ilu.module_from_spec(_sp); _sp.loader.exec_module(_L)
+_LEAVES = fill(_L.leaves_svg(label=_L.COPY["lab1"][0], p="og")).replace(
+    'class="scene"', 'style="position:absolute;right:0;bottom:0;height:500px;width:auto;'
+    '-webkit-mask-image:linear-gradient(to right,transparent,#000 24%),linear-gradient(to bottom,transparent,#000 26%);'
+    'mask-image:linear-gradient(to right,transparent,#000 24%),linear-gradient(to bottom,transparent,#000 26%);'
+    '-webkit-mask-composite:source-in;mask-composite:intersect"')
+
 CARDS = {
+    # the landing prototype's card (landing.html): night, the untied leaves beside the reading lamp, as its first still draws them
+    "og-landing.png": '<style>body{background:%s}</style><div class="inner" style="max-width:540px">'
+                      '<h1 style="font-size:66px">siliconwat.com</h1>'
+                      '<p style="max-width:19ch">“Thus have I heard.” Scroll through it in 3D: a prototype.</p></div>%s'
+                      % (fill("@NIGHT@"), _LEAVES),
     "og.png": '<div class="inner"><div class="pali">ឯវំ មេ សុតំ ។</div><h1 style="font-size:84px">siliconwat.com</h1>'
               '<p style="max-width:26ch">Find it in the Tipiṭaka. Drawings, in English and Khmer.</p></div>',
     "og-finder.png": '<div class="inner"><div class="pali">ឯវំ មេ សុតំ ។</div><h1 style="font-size:78px">The finder</h1>'
