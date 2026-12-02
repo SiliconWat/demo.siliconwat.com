@@ -147,8 +147,10 @@ def spines(x, y, items, r, sw=5.0, gap=0.6, hmin=96, hmax=112):
             continue
         hh = hmin + r() * (hmax - hmin)
         out.append('<rect x="%s" y="%s" width="%s" height="%s" fill="%s"/>' % (n(cx), n(y - hh), n(sw), n(hh), color))
-        out.append('<path d="M%s %sh%s M%s %sh%s" stroke="@TRIM@" stroke-width=".8" opacity=".75"/>'
+        # bands and a shaded edge in dark ink, so they read on all three basket colors (gold vanished on yellow and orange)
+        out.append('<path d="M%s %sh%s M%s %sh%s" stroke="@INCISE@" stroke-width=".9" opacity=".45"/>'
                    % (n(cx + .6), n(y - hh + 9), n(sw - 1.2), n(cx + .6), n(y - 12), n(sw - 1.2)))
+        out.append('<path d="M%s %sv%s" stroke="@INCISE@" stroke-width=".8" opacity=".3"/>' % (n(cx + sw - .4), n(y - hh), n(hh)))
         cx += sw + gap
     return "".join(out), cx
 
@@ -223,7 +225,7 @@ def dawn_svg(w=390, h=380, label="", p="s4"):
             for i in range(m):
                 bw = 32 + r() * 5
                 o.append('<rect x="%s" y="%s" width="%s" height="2.6" rx=".6" fill="%s"/>' % (n(x + 17 - bw / 2 + r() * 2 - 1), n(base - (i + 1) * 3.1), n(bw), color))
-                o.append('<path d="M%s %sh%s" stroke="@SPINE_HI@" stroke-width=".5" opacity=".6"/>' % (n(x + 17 - bw / 2 + 2), n(base - (i + 1) * 3.1 + .8), n(bw - 6)))
+                o.append('<path d="M%s %sh%s" stroke="@INCISE@" stroke-width=".5" opacity=".35"/>' % (n(x + 17 - bw / 2 + 2), n(base - (i + 1) * 3.1 + 2.3), n(bw - 4)))
             o.append('<path d="M%s %dL%s %dL%s %dz" fill="@PLAIN_2@" opacity=".55"/>' % (n(x), base, n(x - m * 1.6), base + 7, n(x + 34), base))
             x += 38
         x += 18

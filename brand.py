@@ -17,12 +17,14 @@ ACCENT, ACCENT_DARK = "#c2410c", "#fdba74"
 PAPER, PRINT = "#f3ecdc", "#2a2420"
 # The landing's scene (siliconwat.com, A775(c), "Thus have I heard"): a palm-leaf bundle under a clay reading lamp, the printed
 # volumes in three baskets, an open volume typed, the three baskets at first light. Illustration colors: like a picture they stay
-# fixed in dark mode. ⛔ No figure, seat, altar or offering is drawn, so no color here is a robe's or a shrine's. Provisional.
+# fixed in dark mode. ⛔ No figure, seat, altar or offering is drawn: the basket colors are on BOOKS only, never on a figure. Provisional.
 SCENE = {"NIGHT": "#15110d", "NIGHT_2": "#2a2018", "TABLE": "#3a2b1f", "TABLE_2": "#4a3829", "TABLE_EDGE": "#5b4533",
          "LAMP": "#ffd38a", "LAMP_CORE": "#fff3cf", "CLAY": "#9c6b46", "CLAY_EDGE": "#6e4a2f",
          "LEAF": "#dcc592", "LEAF_2": "#c4a76e", "LEAF_EDGE": "#8d7144", "INCISE": "#33241a", "CORD": "#cdbf9c",
          "COVER": "#5c3b25", "COVER_2": "#78502f", "TRIM": "#c9a24a", "SHELF": "#2f2318",
-         "SPINE_V": "#5d3a2c", "SPINE_S": "#3c4b5d", "SPINE_A": "#47573c", "SPINE_HI": "#8a7354",
+         # the three baskets in their OWN colors (founder 2026-12-02: "the three official colors"), as the estate's Tipitaka reader
+         # bedok.siliconwat.org draws them (src/index.css .basket1-3): Vinaya yellow-400 · Suttanta orange-400 · Abhidhamma red-700
+         "SPINE_V": "#facc15", "SPINE_S": "#fb923c", "SPINE_A": "#b91c1c", "SPINE_HI": "#fff3cf",
          "PAGE": "#f3ecdc", "PAGE_2": "#e7dcc4", "TYPED": "#fbf8f1", "BAR": "#cbc1ad", "BAR_2": "#a99f8b",
          "DAWN": "#f3c9a6", "DAWN_2": "#fbe3c9", "SUN": "#ffe2a3", "PLAIN": "#e2c9a2", "PLAIN_2": "#d4b78c",
          "DUSK_INK": "#f6f1e4", "DAWN_INK": "#2b2030"}
