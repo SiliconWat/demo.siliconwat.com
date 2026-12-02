@@ -100,7 +100,10 @@ def leaf(x, y, w, h, fill_="@LEAF@", holes=True):
 
 
 # ── step 1: the palm-leaf bundle untied beside the lamp; the first leaf lies in front, its words incised ──────────────
-def leaves_svg(w=390, h=540, label="", p="s1"):
+TOP1 = 150  # the viewBox starts here: the dark sky above the bundle was empty, and pushed the first view's words off a small phone
+
+
+def leaves_svg(w=390, h=476, label="", p="s1"):  # the empty table below the leaf trimmed too (the same read)
     r = rng(11)
     o = [defs(p, lamp=("312", "300", "260")), '<rect width="%d" height="%d" fill="url(#%s-sky)"/>' % (w, h, p),
          '<rect width="%d" height="%d" fill="url(#%s-lamp)"/>' % (w, h, p)]
@@ -129,7 +132,7 @@ def leaves_svg(w=390, h=540, label="", p="s1"):
     for k, (x0, x1) in enumerate(((160, 264), (286, 348))):  # the rest of the line, too small to read, around the second hole
         o.append('<path d="M%d %d h%d" stroke="@INCISE@" stroke-width="2" stroke-dasharray="3 2 6 2 4 3" opacity=".5"/>' % (x0, ly + 22, x1 - x0))
     o.append(lamp(p, 318, 300, 1.0))
-    return '<svg class="scene" viewBox="0 0 %d %d" role="img" aria-label="%s">%s</svg>' % (w, h, label, "".join(o))
+    return '<svg class="scene" viewBox="0 %d %d %d" role="img" aria-label="%s">%s</svg>' % (TOP1, w, h - TOP1, label, "".join(o))
 
 
 # ── step 2: the printed volumes, 110 in three baskets (13 · 64 · 33), on two long shelves, the same lamp ────────────────
@@ -260,12 +263,12 @@ COPY = {
              "the Pāli words evamme sutam, Thus have I heard",
              "ពេលយប់ ក្បែរចង្កៀងអានដីឥដ្ឋតូចមួយ៖ បាច់សាស្ត្រាស្លឹករឹតមួយដែលស្រាយចំណង ហើយនៅលើស្លឹកទីមួយ មានពាក្យបាលី ឯវម្មេ សុតំ ចារជាអក្សរខ្មែរ"),
     "cap1a": ("“Thus have I heard.”", "«%s»" % HEARD_KM),
-    "src1": ("%s: the Pāli, as the Buddhist Institute printed it" % EVAM[0], "%s៖ ពាក្យបាលី តាមការបោះពុម្ពរបស់ពុទ្ធសាសនបណ្ឌិត្យ" % EVAM[1]),
+    "src1": ("%s: the Pāli words, as Cambodia's Buddhist Institute printed them" % EVAM[0], "%s៖ ពាក្យបាលី តាមការបោះពុម្ពរបស់ពុទ្ធសាសនបណ្ឌិត្យ" % EVAM[1]),
     "cap1b": ("Most of the suttas, the Buddha's discourses, open with these words: the teaching was heard, remembered and passed on.",
               "សូត្រភាគច្រើន ដែលជាព្រះធម្មទេសនារបស់ព្រះពុទ្ធ ចាប់ផ្តើមដោយពាក្យទាំងនេះ៖ ព្រះធម៌ត្រូវបានស្តាប់ ចងចាំ ហើយបន្តតៗគ្នាមក។"),
     # the condition of the offering ruling (12/02), with the header naming Buddha AI: said in the FIRST view
     "not": ("Buddha AI ℠ is not the Buddha. It is a design for finding what the teaching says.",
-            "Buddha AI ℠ មិនមែនជាព្រះពុទ្ធទេ។ វាជាការរចនាមួយ សម្រាប់ស្វែងរកអ្វីដែលព្រះធម៌បានចែង។"),
+            "Buddha AI ℠ មិនមែនជាព្រះពុទ្ធទេ។ វាជាការរចនាមួយ សម្រាប់ស្វែងរកអ្វីដែលព្រះធម៌បង្រៀន។"),
     "lab2": ("The leaves become printed books: the volumes of the Buddhist Institute's edition on two long shelves, in three baskets, lit by the same lamp",
              "ស្លឹករឹតក្លាយជាសៀវភៅបោះពុម្ព៖ ភាគនានានៃការបោះពុម្ពរបស់ពុទ្ធសាសនបណ្ឌិត្យ លើធ្នើវែងពីរ ជាបិដកបី បំភ្លឺដោយចង្កៀងដដែល"),
     "cap2a": ("In Phnom Penh, from 1927 to 1969, the Buddhist Institute printed the canon in Pāli and Khmer, in 110 volumes.",
@@ -347,9 +350,9 @@ def quote(t):
 
 
 def L1(t, km):
-    return ('<div class="hero">%s%s<p class="cap1">%s</p><p class="cap2">%s</p><p class="cap2">%s</p><span class="not">%s</span>'
+    return ('<div class="hero">%s%s<p class="cap1">%s</p><span class="not">%s</span><p class="cap2">%s</p><p class="cap2">%s</p>'
             '<span class="drawn">%s</span><span class="cue">%s ↓</span></div>'
-            % (header(t, km), leaves_svg(label=lab(t, "lab1")), t(*COPY["cap1a"]), t(*COPY["src1"]), t(*COPY["cap1b"]), t(*COPY["not"]),
+            % (header(t, km), leaves_svg(label=lab(t, "lab1")), t(*COPY["cap1a"]), t(*COPY["not"]), t(*COPY["src1"]), t(*COPY["cap1b"]),
                t(*DRAWN), t(*COPY["scroll"])))
 
 
@@ -377,9 +380,9 @@ def L4(t, km, dark=False):
 
 
 def D1(t, km):
-    return ('<div class="hero">%s<div class="split"><div><p class="cap1">%s</p><p class="cap2">%s</p><p class="cap2">%s</p><span class="not">%s</span>'
+    return ('<div class="hero">%s<div class="split"><div><p class="cap1">%s</p><span class="not">%s</span><p class="cap2">%s</p><p class="cap2">%s</p>'
             '<span class="drawn">%s</span></div>%s</div></div>'
-            % (header(t, km), t(*COPY["cap1a"]), t(*COPY["src1"]), t(*COPY["cap1b"]), t(*COPY["not"]), t(*DRAWN), leaves_svg(label=lab(t, "lab1"))))
+            % (header(t, km), t(*COPY["cap1a"]), t(*COPY["not"]), t(*COPY["src1"]), t(*COPY["cap1b"]), t(*DRAWN), leaves_svg(label=lab(t, "lab1"))))
 
 
 SCREENS = [("1", "Thus have I heard: the palm leaves", L1), ("2", "The printed volumes, in three baskets", L2),
