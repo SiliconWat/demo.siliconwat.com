@@ -14,7 +14,7 @@ title is *Buddha AI ℠*, and the first view says it is not the Buddha.
 - Rebuild: `python3 build-boards.py && python3 build-landing.py`, then `measure.py` and both again (below). Each generator keeps the
   other's page in `canvas.json`. Private refusals live in a gitignored `barred.local.txt`; without it the build says so.
 
-**The finder**, now served at `buddha.siliconwat.com` (tab *the finder*), below.
+**The finder**, which moves to `buddha.siliconwat.com` at its launch (nothing is served there yet; tab *the finder*), below.
 
 Drawings of `siliconwat.com` v1, **the finder**: a free page where a person asks in their own words, in Khmer or English, and
 sees the typed pages of the Khmer Tipiṭaka (the Buddhist Institute edition, 1927–69) that may answer, with the lines

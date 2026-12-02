@@ -407,7 +407,7 @@ def main():
     hts = json.load(io.open(hpath)) if os.path.exists(hpath) else {}
     hh = lambda f, base=H: max(base, int(hts.get(f, base)))
     tall = lambda sfx: max([H] + [int(v) for k, v in hts.items() if k.endswith(sfx) and k.startswith("S")])  # the finder's own boards only
-    pages = [{"id": "finder", "name": "buddha.siliconwat.com · the finder"}]  # served there since 2026-12-02 (A775(c))
+    pages = [{"id": "finder", "name": "buddha.siliconwat.com · the finder"}]  # its address from its launch (A775(c), 2026-12-02); nothing is served there yet
     boards = []
     y_km = tall(".html") + 160
     for i, (sid, title, render) in enumerate(SCREENS):
