@@ -3,7 +3,7 @@
 
     python3 build-boards.py && python3 build-index.py && python3 build-wall.py
 
-The spec is private (SW/siliconwat.com/siliconwat.com/SPEC.md); these drawings follow it. The neutrals are READ from the vendored
+The spec is private (SW/siliconwat.com/buddha.siliconwat.com/SPEC.md, the finder; the landing's is SW/siliconwat.com/siliconwat.com/SPEC.md); these drawings follow it. The neutrals are READ from the vendored
 brand layer (brand.py, guarded by scripts/check-brand.mjs); this surface's own colors are the one marked block in brand.py.
 
 A Silicon Wat surface: no B-Emblem and no heart anywhere (the emblem stands for the B in HeartBank), and the icon is a PLACEHOLDER

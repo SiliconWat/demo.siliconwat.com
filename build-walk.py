@@ -6,7 +6,7 @@
 ⛔ It is built from the SAME screen functions as the drawings (build-boards.py, its WALK hooks on), so the words cannot drift.
 ⛔ It searches NOTHING (founder 2026-11-25/26): one fixed example (anger) and one no-close-match example (smartphones), with the
    real passages as typed; anything else typed says so in one plain line. A working finder is not shown to the test's writers
-   before the freeze (SW/siliconwat.com/siliconwat.com/eval/known-answer/PREREG.md).
+   before the freeze (SW/siliconwat.com/buddha.siliconwat.com/eval/known-answer/PREREG.md).
 ⛔ It owns its head (charset, viewport, the [hidden] rule): a page served raw gets no skeleton to lean on (/build phase 2).
 The build refuses: a data-go with no view to go to, a view missing in either language, the boards' own refusals on every view,
 unbalanced divs, and a script that does not parse (node --check).
