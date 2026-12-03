@@ -297,9 +297,15 @@ COPY = {
     "jewels1": ("Silicon Wat keeps one site for each of the Buddha, the Dharma and the Sangha.",
                 "Silicon Wat មានគេហទំព័រមួយ សម្រាប់ព្រះពុទ្ធ ព្រះធម៌ និងព្រះសង្ឃ នីមួយៗ។"),
     "about": ("About Buddha AI ℠", "អំពី Buddha AI ℠"),
+    # the two disclosure lines stay ENGLISH in both languages until a native reader approves their Khmer (/build Default 3: legal and
+    # disclosure text never ships in unreviewed Khmer), as on siliconwat.org and siliconwat.dev (MA A775(d), 2026-12-02); the Khmer
+    # side IS the English, and the prototype writes them plain (no language spans), so the Khmer view shows them in English
     "operated": ("Operated by Thon Ly until Silicon Wat ℠ is a nonprofit · support@siliconwat.com",
-                 "ដំណើរការដោយ Thon Ly រហូតដល់ Silicon Wat ℠ ក្លាយជាអង្គការមិនរកប្រាក់ចំណេញ · support@siliconwat.com"),
-    "visits": ("Visits are counted without cookies.", "ការចូលមើលត្រូវបានរាប់ដោយគ្មានខូគី។"),
+                 "Operated by Thon Ly until Silicon Wat ℠ is a nonprofit · support@siliconwat.com"),
+    "visits": ("Visits are counted without cookies.", "Visits are counted without cookies."),
+    # the privacy policy's link (MA A775(d); founder 2026-12-02: "yes to the privacy pages"): a link on the site (/privacy/), plain
+    # text here, as About is (the policy is the site's, not the drawings'); the Khmer our draft
+    "privacy": ("Privacy policy", "គោលការណ៍ឯកជនភាព"),
     # the founder line (founder 2026-12-01, "let's go with Reciter"): never the CEO clause on a Silicon Wat page
     "founder": ('<a href="https://thonly.org">Thon Ly</a> is the Founder · <a href="https://missaquarius.com">Miss Aquarius℠ Titleholder</a> is the Reciter',
                 '<a href="https://thonly.org">Thon Ly</a> ជាស្ថាបនិក · <a href="https://missaquarius.com">Miss Aquarius℠ Titleholder</a> ជាអ្នកសូត្រ'),
@@ -380,9 +386,10 @@ def L4(t, km, dark=False):
     founder = re.sub(r' href="[^"]*"', "", t(*COPY["founder"]))  # a drawing links nowhere
     return ('<div class="hero dawn">%s%s%s<p class="cap2">%s</p><span class="drawn">%s</span></div>'
             '<h2 class="wh">%s</h2><p class="cap2">%s</p>%s<a class="about">%s →</a>'
-            '<div class="lfoot"><p>%s</p><p>%s</p><div class="row2"><span class="who">%s</span><span class="seg">%s</span></div></div>'
+            '<div class="lfoot"><p>%s</p><p>%s</p><p>%s</p><div class="row2"><span class="who">%s</span><span class="seg">%s</span></div></div>'
             % (header(t, km), dawn_svg(label=lab(t, "lab4")), quote(t), t(*COPY["cap4b"]), t(*DRAWN),
-               t(*COPY["jewels"]), t(*COPY["jewels1"]), jewels, t(*COPY["about"]), t(*COPY["operated"]), t(*COPY["visits"]), founder, themes))
+               t(*COPY["jewels"]), t(*COPY["jewels1"]), jewels, t(*COPY["about"]), t(*COPY["operated"]), t(*COPY["visits"]),
+               t(*COPY["privacy"]), founder, themes))
 
 
 def D1(t, km):
@@ -454,11 +461,11 @@ def proto(scene_js, scene_v, css):
             '<div class="draft">Khmer: our draft, not yet reviewed · ភាសាខ្មែរ៖ សេចក្តីព្រាងរបស់យើង មិនទាន់បានពិនិត្យ</div></header>'
             '<main>%s%s%s<section class="panel"><h2>%s</h2>%s</section>%s'
             '<section class="panel"><h2>%s</h2><p class="lead">%s</p>%s<span class="about">%s →</span></section>'
-            '<footer class="panel"><p>%s</p><p>%s</p><div class="row2"><span class="who">%s</span><span class="seg">%s</span></div>'
+            '<footer class="panel"><p>%s</p><p>%s</p><p class="legal"><span class="privacy">%s</span></p><div class="row2"><span class="who">%s</span><span class="seg">%s</span></div>'
             '<p class="proto">%s</p></footer></main><div id="toast" hidden>%s</div>'
             % (SHARE, beat(0, b0), beat(1, b1), beat(2, b2), tt(*COPY["work"]), proto_cards(), beat(3, b3, dawn=True),
-               tt(*COPY["jewels"]), tt(*COPY["jewels1"]), jewels, tt(*COPY["about"]), tt(*COPY["operated"]), tt(*COPY["visits"]),
-               tt(*COPY["founder"]), themes, tt(*PROTO_LINE), tt("Link copied", "បានចម្លងតំណ")))
+               tt(*COPY["jewels"]), tt(*COPY["jewels1"]), jewels, tt(*COPY["about"]), COPY["operated"][0], COPY["visits"][0],
+               tt(*COPY["privacy"]), tt(*COPY["founder"]), themes, tt(*PROTO_LINE), tt("Link copied", "បានចម្លងតំណ")))
     body = body.replace("℠", '<span class="sm">℠</span>')
     textof = lambda h: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"<(svg|script|style)\b.*?</\1>", " ", h, flags=re.S)))
     plain = textof(body)
