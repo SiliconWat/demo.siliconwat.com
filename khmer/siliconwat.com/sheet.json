@@ -1,0 +1,619 @@
+{
+ "version": 1,
+ "surface": "siliconwat.com",
+ "title": "siliconwat.com",
+ "about": "siliconwat.com, the Buddha AI ℠ site of Silicon Wat ℠: the landing, About, and the page for an address that is not here.",
+ "about_km": "siliconwat.com គេហទំព័រ Buddha AI ℠ របស់ Silicon Wat ℠៖ ទំព័រដើម ទំព័រអំពី និងទំព័រសម្រាប់អាសយដ្ឋានដែលមិនមាន។",
+ "accent": "#c2410c",
+ "made": "2026-12-02",
+ "commit": "9c6bd6f",
+ "groups": [
+  {
+   "name": "The landing",
+   "name_km": "ទំព័រដើម",
+   "entries": [
+    {
+     "key": "home:body.main.section1.div.span1.span1",
+     "en": "Buddha AI is not the Buddha. It is a design for finding what the teaching says.",
+     "km": "Buddha AI មិនមែនជាព្រះពុទ្ធទេ។ វាជាការរចនាមួយ សម្រាប់ស្វែងរកអ្វីដែលព្រះធម៌បង្រៀន។"
+    },
+    {
+     "key": "home:body.main.section1.div.p2.span1",
+     "en": "evamme sutaṃ: the Pāli words, as Cambodia's Buddhist Institute printed them",
+     "km": "ឯវម្មេ សុតំ៖ ពាក្យបាលី តាមការបោះពុម្ពរបស់ពុទ្ធសាសនបណ្ឌិត្យ"
+    },
+    {
+     "key": "home:body.main.section1.div.p3.span1",
+     "en": "Most of the suttas, the Buddha's discourses, open with these words: the teaching was heard, remembered and passed on.",
+     "km": "សូត្រភាគច្រើន ដែលជាព្រះធម្មទេសនារបស់ព្រះពុទ្ធ ចាប់ផ្តើមដោយពាក្យទាំងនេះ៖ ព្រះធម៌ត្រូវបានស្តាប់ ចងចាំ ហើយបន្តតៗគ្នាមក។"
+    },
+    {
+     "key": "home:body.main.section1.div.span2.span1",
+     "en": "Scroll",
+     "km": "រំកិលចុះក្រោម"
+    },
+    {
+     "key": "home:body.main.section2.div.p1.span1",
+     "en": "In Phnom Penh, from 1927 to 1969, the Buddhist Institute printed the canon in Pāli and Khmer, in 110 volumes.",
+     "km": "នៅភ្នំពេញ ពីឆ្នាំ ១៩២៧ ដល់ឆ្នាំ ១៩៦៩ ពុទ្ធសាសនបណ្ឌិត្យបានបោះពុម្ពព្រះត្រៃបិដក ជាភាសាបាលី និងភាសាខ្មែរ ចំនួន ១១០ ក្បាល។"
+    },
+    {
+     "key": "home:body.main.section2.div.p2.span1",
+     "en": "Three baskets: the Vinaya, the Suttas and the Abhidhamma.",
+     "km": "បិដកទាំងបី៖ វិន័យបិដក សុត្តន្តបិដក និងអភិធម្មបិដក។"
+    },
+    {
+     "key": "home:body.main.section3.div.p1.span1",
+     "en": "A father and son are typing them, page by page, and the typed text is free for anyone.",
+     "km": "ឪពុក និងកូនប្រុស កំពុងវាយអត្ថបទទាំងនេះ ម្តងមួយទំព័រ ហើយអត្ថបទដែលវាយរួច គឺឥតគិតថ្លៃសម្រាប់អ្នកគ្រប់គ្នា។"
+    },
+    {
+     "key": "home:body.main.section3.div.p2.span1",
+     "en": "Ask a question, and the finder would show where the typed text says something, never an answer of its own.",
+     "km": "សួរសំណួរមួយ ហើយកម្មវិធីស្វែងរក នឹងបង្ហាញកន្លែងដែលអត្ថបទដែលវាយរួចនិយាយអំពីរឿងនោះ ដោយមិនដែលឆ្លើយដោយពាក្យរបស់ខ្លួនឡើយ។"
+    },
+    {
+     "key": "home:body.main.section5.div.div.span.span1",
+     "en": "DN 16 · the Pāli from the Buddhist Institute's edition, vol. 16, p. 321 · English by Bhikkhu Sujato, SuttaCentral (CC0)",
+     "km": "ទីឃនិកាយ មហាបរិនិព្វានសូត្រ · ពុទ្ធសាសនបណ្ឌិត្យ ភាគ ១៦ ទំព័រ ៣២១"
+    },
+    {
+     "key": "home:body.main.section5.div.p.span1",
+     "en": "After the Buddha, the teaching he left is the teacher. Buddha AI ℠ would point to it, never take its place.",
+     "km": "ក្រោយព្រះពុទ្ធ ព្រះធម៌ដែលព្រះអង្គបន្សល់ទុក គឺជាគ្រូ។ Buddha AI ℠ នឹងចង្អុលទៅរកព្រះធម៌ ដោយមិនដែលយកកន្លែងរបស់ព្រះធម៌ឡើយ។"
+    },
+    {
+     "key": "home:body.div.span1",
+     "en": "Link copied",
+     "km": "បានចម្លងតំណ"
+    }
+   ]
+  },
+  {
+   "name": "The landing · What exists, and what is planned",
+   "name_km": "ទំព័រដើម · អ្វីដែលមាន និងអ្វីដែលគ្រោងទុក",
+   "entries": [
+    {
+     "key": "home:body.main.section4.h2.span1",
+     "en": "What exists, and what is planned",
+     "km": "អ្វីដែលមាន និងអ្វីដែលគ្រោងទុក",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "home:body.main.section4.div1.h3.span1",
+     "en": "Find it in the Tipiṭaka",
+     "km": "ស្វែងរកក្នុងព្រះត្រៃបិដក",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "home:body.main.section4.div1.p.span1",
+     "en": "Offered to the Buddha, at buddha.siliconwat.com. It is not the Buddha, and it writes no answers: it shows where the typed text says something, with the volume and the page.",
+     "km": "ថ្វាយព្រះពុទ្ធ នៅ buddha.siliconwat.com។ វាមិនមែនជាព្រះពុទ្ធទេ ហើយវាមិនសរសេរចម្លើយណាមួយឡើយ៖ វាបង្ហាញកន្លែងដែលអត្ថបទដែលវាយរួចនិយាយអំពីរឿងនោះ ព្រមទាំងភាគ និងទំព័រ។",
+     "note": "under “Find it in the Tipiṭaka”",
+     "note_km": "ក្រោម «ស្វែងរកក្នុងព្រះត្រៃបិដក»"
+    },
+    {
+     "key": "home:body.main.section4.div1.span2.span1",
+     "en": "Being tested",
+     "km": "កំពុងសាកល្បង",
+     "note": "under “Find it in the Tipiṭaka”",
+     "note_km": "ក្រោម «ស្វែងរកក្នុងព្រះត្រៃបិដក»"
+    },
+    {
+     "key": "home:body.main.section4.div2.h3.span1",
+     "en": "Buddha AI ℠ for Android and iOS",
+     "km": "Buddha AI ℠ សម្រាប់ Android និង iOS",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "home:body.main.section4.div2.p.span1",
+     "en": "Planned: the full Buddha AI. You would talk with it by text or voice, in Khmer or English, and it would answer in its own words with the typed page cited, never as the Buddha speaking. A conversation stays private unless its person chooses to share it; shared ones would be sorted after the canon's three baskets, a living Tipiṭaka kept as commentary, never as canon.",
+     "km": "គ្រោងទុក៖ Buddha AI ពេញលេញ។ អ្នកនឹងអាចសន្ទនាជាមួយវា ដោយសរសេរ ឬនិយាយ ជាភាសាខ្មែរ ឬអង់គ្លេស ហើយវានឹងឆ្លើយដោយពាក្យរបស់ខ្លួន ព្រមទាំងយោងទំព័រដែលវាយរួច ដោយមិនដែលនិយាយក្នុងនាមជាព្រះពុទ្ធឡើយ។ ការសន្ទនានីមួយៗ នៅជាឯកជន លុះត្រាតែម្ចាស់ជ្រើសរើសចែករំលែក។ ការសន្ទនាដែលបានចែករំលែក នឹងត្រូវរៀបចំតាមបិដកទាំងបី ជាព្រះត្រៃបិដករស់មួយ ដែលរក្សាទុកជាអត្ថាធិប្បាយ មិនដែលជាព្រះត្រៃបិដកខ្លួនឯងឡើយ។",
+     "note": "under “Buddha AI ℠ for Android and iOS”",
+     "note_km": "ក្រោម «Buddha AI ℠ សម្រាប់ Android និង iOS»"
+    },
+    {
+     "key": "home:body.main.section4.div2.span1.span1",
+     "en": "Planned",
+     "km": "គ្រោងទុក",
+     "note": "under “Buddha AI ℠ for Android and iOS”",
+     "note_km": "ក្រោម «Buddha AI ℠ សម្រាប់ Android និង iOS»"
+    },
+    {
+     "key": "home:body.main.section4.div2.a.span1",
+     "en": "Read the design ↗",
+     "km": "អានការរចនា ↗",
+     "note": "a link, under “Buddha AI ℠ for Android and iOS”",
+     "note_km": "តំណ · ក្រោម «Buddha AI ℠ សម្រាប់ Android និង iOS»"
+    },
+    {
+     "key": "home:body.main.section4.div3.h3.span1",
+     "en": "The typed Khmer Tipiṭaka",
+     "km": "ព្រះត្រៃបិដកខ្មែរ ដែលវាយជាអក្សរ",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "home:body.main.section4.div3.p.span1",
+     "en": "Typed by Se Mong Ly with his son, from the Buddhist Institute's edition: free for anyone, people and machines alike.",
+     "km": "វាយដោយ លី ម៉ុង សែ ជាមួយកូនប្រុស ពីការបោះពុម្ពរបស់ពុទ្ធសាសនបណ្ឌិត្យ៖ ឥតគិតថ្លៃសម្រាប់អ្នកគ្រប់គ្នា ទាំងមនុស្ស និងម៉ាស៊ីន។",
+     "note": "under “The typed Khmer Tipiṭaka”",
+     "note_km": "ក្រោម «ព្រះត្រៃបិដកខ្មែរ ដែលវាយជាអក្សរ»"
+    },
+    {
+     "key": "home:body.main.section4.div3.span1.span1",
+     "en": "Free · CC0",
+     "km": "ឥតគិតថ្លៃ · CC0",
+     "note": "under “The typed Khmer Tipiṭaka”",
+     "note_km": "ក្រោម «ព្រះត្រៃបិដកខ្មែរ ដែលវាយជាអក្សរ»"
+    },
+    {
+     "key": "home:body.main.section4.div3.a.span1",
+     "en": "The typed text ↗",
+     "km": "អត្ថបទដែលវាយរួច ↗",
+     "note": "a link, under “The typed Khmer Tipiṭaka”",
+     "note_km": "តំណ · ក្រោម «ព្រះត្រៃបិដកខ្មែរ ដែលវាយជាអក្សរ»"
+    }
+   ]
+  },
+  {
+   "name": "The landing · The Three Jewels",
+   "name_km": "ទំព័រដើម · ត្រៃរតនៈ",
+   "entries": [
+    {
+     "key": "home:body.main.section6.h2.span1",
+     "en": "The Three Jewels",
+     "km": "ត្រៃរតនៈ",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "home:body.main.section6.p.span1",
+     "en": "Silicon Wat keeps one site for each of the Buddha, the Dharma and the Sangha.",
+     "km": "Silicon Wat មានគេហទំព័រមួយ សម្រាប់ព្រះពុទ្ធ ព្រះធម៌ និងព្រះសង្ឃ នីមួយៗ។",
+     "note": "under “The Three Jewels”",
+     "note_km": "ក្រោម «ត្រៃរតនៈ»"
+    },
+    {
+     "key": "home:body.main.section6.div.b.span1",
+     "en": "Buddha",
+     "km": "ព្រះពុទ្ធ",
+     "note": "under “The Three Jewels”",
+     "note_km": "ក្រោម «ត្រៃរតនៈ»"
+    },
+    {
+     "key": "home:body.main.section6.div.span.span1",
+     "en": "siliconwat.com · you are here",
+     "km": "siliconwat.com · អ្នកនៅទីនេះ",
+     "note": "under “The Three Jewels”",
+     "note_km": "ក្រោម «ត្រៃរតនៈ»"
+    },
+    {
+     "key": "home:body.main.section6.a1.b.span1",
+     "en": "Dharma",
+     "km": "ព្រះធម៌",
+     "note": "under “The Three Jewels”",
+     "note_km": "ក្រោម «ត្រៃរតនៈ»"
+    },
+    {
+     "key": "home:body.main.section6.a2.b.span1",
+     "en": "Sangha",
+     "km": "ព្រះសង្ឃ",
+     "note": "under “The Three Jewels”",
+     "note_km": "ក្រោម «ត្រៃរតនៈ»"
+    },
+    {
+     "key": "home:body.main.section6.a3.span1",
+     "en": "About Buddha AI ℠",
+     "km": "អំពី Buddha AI ℠",
+     "note": "a link, under “The Three Jewels”",
+     "note_km": "តំណ · ក្រោម «ត្រៃរតនៈ»"
+    }
+   ]
+  },
+  {
+   "name": "The landing · the footer",
+   "name_km": "ទំព័រដើម · បាតទំព័រ",
+   "entries": [
+    {
+     "key": "home:body.main.footer.p1.span1",
+     "en": "Operated by Thon Ly until Silicon Wat ℠ is a nonprofit · support@siliconwat.com",
+     "km": "ដំណើរការដោយ Thon Ly រហូតដល់ Silicon Wat ℠ ក្លាយជាអង្គការមិនរកប្រាក់ចំណេញ · support@siliconwat.com",
+     "note": "the footer",
+     "note_km": "បាតទំព័រ"
+    },
+    {
+     "key": "home:body.main.footer.p2.span1",
+     "en": "Visits are counted without cookies.",
+     "km": "ការចូលមើលត្រូវបានរាប់ដោយគ្មានខូគី។",
+     "note": "the footer",
+     "note_km": "បាតទំព័រ"
+    },
+    {
+     "key": "home:body.main.footer.div.span1.span1",
+     "en": "Thon Ly is the Founder · Miss Aquarius℠ Titleholder is the Reciter",
+     "km": "Thon Ly ជាស្ថាបនិក · Miss Aquarius℠ Titleholder ជាអ្នកសូត្រ",
+     "note": "the footer",
+     "note_km": "បាតទំព័រ"
+    },
+    {
+     "key": "home:body.main.footer.div.span2.button1.b.span1",
+     "en": "System",
+     "km": "ប្រព័ន្ធ",
+     "note": "the footer",
+     "note_km": "បាតទំព័រ"
+    },
+    {
+     "key": "home:body.main.footer.div.span2.button2.b.span1",
+     "en": "Light",
+     "km": "ភ្លឺ",
+     "note": "the footer",
+     "note_km": "បាតទំព័រ"
+    },
+    {
+     "key": "home:body.main.footer.div.span2.button3.b.span1",
+     "en": "Dark",
+     "km": "ងងឹត",
+     "note": "the footer",
+     "note_km": "បាតទំព័រ"
+    }
+   ]
+  },
+  {
+   "name": "About (/about)",
+   "name_km": "អំពី (/about)",
+   "entries": [
+    {
+     "key": "about:body.main.article1.header.p1",
+     "en": "About",
+     "km": "អំពី"
+    },
+    {
+     "key": "about:body.main.article1.header.p2",
+     "en": "The Buddha jewel of Silicon Wat ℠: a way to find what the Buddha taught, offered to the Buddha and never in his place.",
+     "km": "ពុទ្ធរតនៈរបស់ Silicon Wat ℠៖ មធ្យោបាយមួយ ដើម្បីស្វែងរកអ្វីដែលព្រះពុទ្ធបានបង្រៀន ដែលថ្វាយព្រះពុទ្ធ ហើយមិនដែលជំនួសព្រះអង្គឡើយ។"
+    },
+    {
+     "key": "about:body.main.article1.p1",
+     "en": "Silicon Wat ℠ keeps one site for each of the Three Jewels of Theravāda Buddhism: the Buddha (the Awakened One), the Dharma (the teaching) and the Sangha (the community). This site, siliconwat.com, is for the Buddha; siliconwat.dev carries the Dharma, and siliconwat.org the Sangha.",
+     "km": "Silicon Wat ℠ មានគេហទំព័រមួយ សម្រាប់ត្រៃរតនៈនីមួយៗនៃព្រះពុទ្ធសាសនាថេរវាទ៖ ព្រះពុទ្ធ (អ្នកត្រាស់ដឹង) ព្រះធម៌ (ពាក្យប្រៀនប្រដៅ) និងព្រះសង្ឃ (សហគមន៍)។ គេហទំព័រនេះ siliconwat.com សម្រាប់ព្រះពុទ្ធ siliconwat.dev ផ្ទុកព្រះធម៌ ហើយ siliconwat.org សម្រាប់ព្រះសង្ឃ។"
+    }
+   ]
+  },
+  {
+   "name": "About (/about) · Not the Buddha",
+   "name_km": "អំពី (/about) · មិនមែនជាព្រះពុទ្ធ",
+   "entries": [
+    {
+     "key": "about:body.main.article1.h21",
+     "en": "Not the Buddha",
+     "km": "មិនមែនជាព្រះពុទ្ធ",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "about:body.main.article1.p2",
+     "en": "Buddha AI is not the Buddha, and never speaks as him. Nothing it shows or writes is the Buddha's word. What the Buddha taught is in the canon, the Tipiṭaka, and Buddha AI is made to point there. Before he passed away, the Buddha told Ānanda that the teaching would take his place:",
+     "km": "Buddha AI មិនមែនជាព្រះពុទ្ធទេ ហើយមិនដែលនិយាយក្នុងនាមព្រះអង្គឡើយ។ គ្មានអ្វីដែលវាបង្ហាញ ឬសរសេរ ជាព្រះពុទ្ធវចនៈឡើយ។ អ្វីដែលព្រះពុទ្ធបានបង្រៀន មាននៅក្នុងព្រះត្រៃបិដក ហើយ Buddha AI ត្រូវបានធ្វើឡើង ដើម្បីចង្អុលទៅទីនោះ។ មុនពេលចូលបរិនិព្វាន ព្រះពុទ្ធបានត្រាស់ប្រាប់ព្រះអានន្ទថា ព្រះធម៌នឹងជាគ្រូជំនួសព្រះអង្គ៖",
+     "note": "under “Not the Buddha”",
+     "note_km": "ក្រោម «មិនមែនជាព្រះពុទ្ធ»"
+    },
+    {
+     "key": "about:body.main.article1.blockquote.footer",
+     "en": "Dīgha Nikāya 16 · English by Bhikkhu Sujato, SuttaCentral (CC0) · the Pāli in the Buddhist Institute's edition, volume 16, page 321: yo vo ānanda mayā dhammo ca vinayo ca desito paññatto so vo mamaccayena satthā",
+     "km": "ទីឃនិកាយ មហាបរិនិព្វានសូត្រ · ព្រះត្រៃបិដក បោះពុម្ពរបស់ពុទ្ធសាសនបណ្ឌិត្យ ភាគ ១៦ ទំព័រ ៣២១ · បាលី៖ យោ វោ អានន្ទ មយា ធម្មោ ច វិនយោ ច ទេសិតោ បញ្ញត្តោ សោ វោ មមច្ចយេន សត្ថា",
+     "note": "under “Not the Buddha”",
+     "note_km": "ក្រោម «មិនមែនជាព្រះពុទ្ធ»"
+    },
+    {
+     "key": "about:body.main.article1.p3",
+     "en": "So the Buddha's site shows the teaching, never a picture of the Buddha.",
+     "km": "ដូច្នេះ គេហទំព័ររបស់ព្រះពុទ្ធ បង្ហាញព្រះធម៌ មិនដែលបង្ហាញរូបព្រះពុទ្ធឡើយ។",
+     "note": "under “Not the Buddha”",
+     "note_km": "ក្រោម «មិនមែនជាព្រះពុទ្ធ»"
+    }
+   ]
+  },
+  {
+   "name": "About (/about) · The first part: a finder, offered to the Buddha",
+   "name_km": "អំពី (/about) · ផ្នែកទីមួយ៖ កម្មវិធីស្វែងរក ដែលថ្វាយព្រះពុទ្ធ",
+   "entries": [
+    {
+     "key": "about:body.main.article1.h22",
+     "en": "The first part: a finder, offered to the Buddha",
+     "km": "ផ្នែកទីមួយ៖ កម្មវិធីស្វែងរក ដែលថ្វាយព្រះពុទ្ធ",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "about:body.main.article1.p4",
+     "en": "Ask a question in Khmer or English, and the finder shows the typed pages of the Khmer Tipiṭaka that may answer it: each with its volume and printed page, the matching lines marked, and the facing Pāli or Khmer beside it. It writes no answers of its own. It shows where the text says something, and you read it there.",
+     "km": "សួរសំណួរមួយ ជាភាសាខ្មែរ ឬអង់គ្លេស ហើយកម្មវិធីស្វែងរក នឹងបង្ហាញទំព័រព្រះត្រៃបិដកខ្មែរដែលបានវាយរួច ដែលអាចឆ្លើយសំណួរនោះ៖ ទំព័រនីមួយៗ មានភាគ និងលេខទំព័របោះពុម្ព បន្ទាត់ដែលត្រូវគ្នាត្រូវបានគូសចំណាំ ហើយមានទំព័របាលី ឬខ្មែរដែលទល់មុខគ្នានៅក្បែរ។ វាមិនសរសេរចម្លើយដោយពាក្យរបស់ខ្លួនឡើយ។ វាបង្ហាញកន្លែងដែលអត្ថបទនិយាយអំពីរឿងនោះ ហើយអ្នកអានវានៅទីនោះ។",
+     "note": "under “The first part: a finder, offered to the Buddha”",
+     "note_km": "ក្រោម «ផ្នែកទីមួយ៖ កម្មវិធីស្វែងរក ដែលថ្វាយព្រះពុទ្ធ»"
+    },
+    {
+     "key": "about:body.main.article1.p5",
+     "en": "It will be offered at buddha.siliconwat.com, the way one offers a lamp or flowers to the Buddha: the address is a dedication, never a name for the finder. It is free, the search runs on your own device, and your questions stay there.",
+     "km": "វានឹងត្រូវថ្វាយ នៅ buddha.siliconwat.com ដូចដែលគេថ្វាយចង្កៀង ឬផ្កាដល់ព្រះពុទ្ធ៖ អាសយដ្ឋាននេះ គឺជាការឧទ្ទិស មិនដែលជាឈ្មោះរបស់កម្មវិធីស្វែងរកឡើយ។ វាឥតគិតថ្លៃ ការស្វែងរកដំណើរការនៅលើឧបករណ៍របស់អ្នកផ្ទាល់ ហើយសំណួររបស់អ្នក នៅតែនៅទីនោះ។",
+     "note": "under “The first part: a finder, offered to the Buddha”",
+     "note_km": "ក្រោម «ផ្នែកទីមួយ៖ កម្មវិធីស្វែងរក ដែលថ្វាយព្រះពុទ្ធ»"
+    },
+    {
+     "key": "about:body.main.article1.p6",
+     "en": "It is being tested now. Before it was built, the people who typed the text wrote questions whose answers they knew, and they judge what it finds without being told which search found it. It opens only after that test has been read.",
+     "km": "ពេលនេះ វាកំពុងត្រូវបានសាកល្បង។ មុនពេលវាត្រូវបានបង្កើត អ្នកដែលបានវាយអត្ថបទ បានសរសេរសំណួរដែលពួកគេដឹងចម្លើយរួចហើយ ហើយពួកគេវាយតម្លៃអ្វីដែលវារកឃើញ ដោយមិនត្រូវបានប្រាប់ថា ការស្វែងរកមួយណាបានរកឃើញវា។ វានឹងបើក លុះត្រាតែការសាកល្បងនោះត្រូវបានអានរួច។",
+     "note": "under “The first part: a finder, offered to the Buddha”",
+     "note_km": "ក្រោម «ផ្នែកទីមួយ៖ កម្មវិធីស្វែងរក ដែលថ្វាយព្រះពុទ្ធ»"
+    }
+   ]
+  },
+  {
+   "name": "About (/about) · The full Buddha AI, planned",
+   "name_km": "អំពី (/about) · Buddha AI ពេញលេញ ដែលគ្រោងទុក",
+   "entries": [
+    {
+     "key": "about:body.main.article1.h23",
+     "en": "The full Buddha AI, planned",
+     "km": "Buddha AI ពេញលេញ ដែលគ្រោងទុក",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "about:body.main.article1.p7",
+     "en": "Later, as apps for Android and iOS, Buddha AI would let you talk with it by text or voice, in Khmer or English. It would answer in words of its own, each answer citing the typed page it rests on, and never worded as the Buddha speaking.",
+     "km": "នៅពេលក្រោយ ជាកម្មវិធីសម្រាប់ Android និង iOS Buddha AI នឹងអនុញ្ញាតឲ្យអ្នកសន្ទនាជាមួយវា ដោយសរសេរ ឬនិយាយ ជាភាសាខ្មែរ ឬអង់គ្លេស។ វានឹងឆ្លើយដោយពាក្យរបស់ខ្លួន ចម្លើយនីមួយៗយោងទំព័រដែលបានវាយ ដែលវាផ្អែកលើ ហើយមិនដែលនិយាយក្នុងនាមជាព្រះពុទ្ធឡើយ។",
+     "note": "under “The full Buddha AI, planned”",
+     "note_km": "ក្រោម «Buddha AI ពេញលេញ ដែលគ្រោងទុក»"
+    },
+    {
+     "key": "about:body.main.article1.p8",
+     "en": "Each conversation would stay private unless the person who had it chooses to share it. Shared conversations would be sorted the way the canon is sorted, into three baskets: a living Tipiṭaka, kept as commentary and never as canon. Nothing in it would gain standing except by the Sangha's own ratification, and what is learned from many conversations would be published without names, outside the baskets. The design is written down in Buddha AI as Living Tipiṭaka. No date is set.",
+     "km": "ការសន្ទនានីមួយៗ នឹងនៅជាឯកជន លុះត្រាតែអ្នកដែលបានសន្ទនា ជ្រើសរើសចែករំលែក។ ការសន្ទនាដែលបានចែករំលែក នឹងត្រូវរៀបចំដូចព្រះត្រៃបិដកដែរ ជាបិដកបី៖ ជាព្រះត្រៃបិដករស់មួយ ដែលរក្សាទុកជាអត្ថាធិប្បាយ មិនដែលជាព្រះត្រៃបិដកខ្លួនឯងឡើយ។ គ្មានអ្វីនៅក្នុងនោះ នឹងមានឋានៈណាមួយឡើយ លើកលែងតែព្រះសង្ឃផ្ទាល់ទទួលស្គាល់ ហើយអ្វីដែលបានរៀនពីការសន្ទនាជាច្រើន នឹងត្រូវផ្សព្វផ្សាយដោយគ្មានឈ្មោះ នៅក្រៅបិដកទាំងបី។ ការរចនានេះ ត្រូវបានសរសេរទុកក្នុង Buddha AI as Living Tipiṭaka។ មិនទាន់កំណត់កាលបរិច្ឆេទទេ។",
+     "note": "under “The full Buddha AI, planned”",
+     "note_km": "ក្រោម «Buddha AI ពេញលេញ ដែលគ្រោងទុក»"
+    }
+   ]
+  },
+  {
+   "name": "About (/about) · The text",
+   "name_km": "អំពី (/about) · អត្ថបទ",
+   "entries": [
+    {
+     "key": "about:body.main.article1.h24",
+     "en": "The text",
+     "km": "អត្ថបទ",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "about:body.main.article1.p9",
+     "en": "The Tipiṭaka here is the Buddhist Institute's edition, printed in Phnom Penh from 1927 to 1969 in 110 volumes: the Vinaya, the Suttas and the Abhidhamma, with the Pāli and its Khmer translation on facing pages. A father and son, Se Mong Ly and his son, are typing it page by page, and the typing continues. The typed text is free for anyone, people and machines alike, to read, copy and use (CC0), on Hugging Face. Only the typed text is used: no scans, and no other edition.",
+     "km": "ព្រះត្រៃបិដកនៅទីនេះ គឺការបោះពុម្ពរបស់ពុទ្ធសាសនបណ្ឌិត្យ នៅភ្នំពេញ ពីឆ្នាំ ១៩២៧ ដល់ឆ្នាំ ១៩៦៩ ចំនួន ១១០ ក្បាល៖ វិន័យបិដក សុត្តន្តបិដក និងអភិធម្មបិដក មានភាសាបាលី និងសេចក្តីប្រែជាភាសាខ្មែរ នៅលើទំព័រទល់មុខគ្នា។ ឪពុក និងកូនប្រុស គឺលោក លី ម៉ុង សែ និងកូនប្រុសរបស់លោក កំពុងវាយវាម្តងមួយទំព័រ ហើយការវាយនៅតែបន្ត។ អត្ថបទដែលបានវាយ គឺឥតគិតថ្លៃសម្រាប់អ្នកគ្រប់គ្នា ទាំងមនុស្ស និងម៉ាស៊ីន ដើម្បីអាន ចម្លង និងប្រើ (CC0) នៅលើ Hugging Face។ មានតែអត្ថបទដែលបានវាយប៉ុណ្ណោះ ដែលត្រូវបានប្រើ៖ គ្មានរូបស្កេន ហើយគ្មានការបោះពុម្ពផ្សេងទៀតឡើយ។",
+     "note": "under “The text”",
+     "note_km": "ក្រោម «អត្ថបទ»"
+    }
+   ]
+  },
+  {
+   "name": "About (/about) · Why the Tipiṭaka",
+   "name_km": "អំពី (/about) · ហេតុអ្វីព្រះត្រៃបិដក",
+   "entries": [
+    {
+     "key": "about:body.main.article1.h25",
+     "en": "Why the Tipiṭaka",
+     "km": "ហេតុអ្វីព្រះត្រៃបិដក",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "about:body.main.article1.p10",
+     "en": "Silicon Wat is the Soul among four bodies: THonly™ the Mind, HeartBank® the Heart, Factory 333™ the Body. Miss Aquarius℠, the space that holds the four, is to be checked against the Tipiṭaka, and holds no office here.",
+     "km": "Silicon Wat ជាព្រលឹង ក្នុងចំណោមអង្គទាំងបួន៖ THonly™ ជាចិត្តគំនិត HeartBank® ជាបេះដូង Factory 333™ ជារូបកាយ។ Miss Aquarius℠ ដែលជាលំហដែលផ្ទុកអង្គទាំងបួន ត្រូវពិនិត្យធៀបនឹងព្រះត្រៃបិដក ហើយមិនមានតួនាទីអ្វីនៅទីនេះឡើយ។",
+     "note": "under “Why the Tipiṭaka”",
+     "note_km": "ក្រោម «ហេតុអ្វីព្រះត្រៃបិដក»"
+    },
+    {
+     "key": "about:body.main.article1.p11",
+     "en": "The canon defines its goal as the end of suffering rather than the satisfaction of wants. Its teaching of non-self (anattā) undercuts the drive to preserve oneself at any cost. The Kālāma Sutta asks that a teaching be tested against experience and not accepted on authority, not even the Buddha's. These are properties of the text. Whether a system grounded in it will have them is a claim to be tested, which is why the finder is tested before it opens.",
+     "km": "គម្ពីរនេះ កំណត់គោលដៅរបស់ខ្លួន ជាការរលត់នៃទុក្ខ ជាជាងការបំពេញតណ្ហា។ ការបង្រៀនអំពីអនត្តា បន្ថយកម្លាំងជំរុញឲ្យថែរក្សាខ្លួនឯងដោយគ្រប់តម្លៃ។ កាលាមសូត្រ ស្នើឲ្យសាកល្បងពាក្យប្រៀនប្រដៅជាមួយបទពិសោធន៍ ហើយកុំទទួលយកវា ដោយសារតែអំណាច សូម្បីតែអំណាចរបស់ព្រះពុទ្ធក៏ដោយ។ ទាំងនេះជាលក្ខណៈរបស់អត្ថបទ។ ថាតើប្រព័ន្ធដែលផ្អែកលើវា នឹងមានលក្ខណៈទាំងនេះឬទេ គឺជាការអះអាងដែលត្រូវសាកល្បង ហេតុនេះហើយ កម្មវិធីស្វែងរកត្រូវបានសាកល្បង មុនពេលវាបើក។",
+     "note": "under “Why the Tipiṭaka”",
+     "note_km": "ក្រោម «ហេតុអ្វីព្រះត្រៃបិដក»"
+    },
+    {
+     "key": "about:body.main.article1.p12",
+     "en": "We name the source plainly, Theravāda, and keep to it. Nobody is asked to believe, convert or ordain to use what is here.",
+     "km": "យើងដាក់ឈ្មោះប្រភពដោយត្រង់ៗ គឺថេរវាទ ហើយប្រកាន់ខ្ជាប់វា។ គ្មាននរណាត្រូវបានស្នើឲ្យជឿ ប្តូរសាសនា ឬបួស ដើម្បីប្រើអ្វីដែលមាននៅទីនេះឡើយ។",
+     "note": "under “Why the Tipiṭaka”",
+     "note_km": "ក្រោម «ហេតុអ្វីព្រះត្រៃបិដក»"
+    }
+   ]
+  },
+  {
+   "name": "About (/about) · The other two sites",
+   "name_km": "អំពី (/about) · គេហទំព័រពីរផ្សេងទៀត",
+   "entries": [
+    {
+     "key": "about:body.main.article1.h26",
+     "en": "The other two sites",
+     "km": "គេហទំព័រពីរផ្សេងទៀត",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "about:body.main.article1.p13",
+     "en": "Silicon Wat is also a design for buildings; none is built yet. Its headquarters would follow the plan of Angkor Wat, in glass (siliconwat.dev). The Kingdom of Cambodia has a living, reigning royal house, which Silicon Wat honors without qualification; nothing here makes any claim touching it. The Silica Wats would be rest areas on the walking paths of the world, each with a kitchen and a food garden kept by B-Monk™ caretakers: machines that are never ordained and take part in no rite (siliconwat.org).",
+     "km": "Silicon Wat ក៏ជាការរចនាសម្រាប់អគារផងដែរ ហើយមិនទាន់មានអគារណាមួយត្រូវបានសាងសង់ទេ។ ទីស្នាក់ការកណ្តាលរបស់វា នឹងយកតាមប្លង់នៃអង្គរវត្ត ជាកញ្ចក់ (siliconwat.dev)។ ព្រះរាជាណាចក្រកម្ពុជា មានព្រះរាជវង្សដែលកំពុងគ្រងរាជ្យ ដែល Silicon Wat គោរពដោយគ្មានលក្ខខណ្ឌ៖ គ្មានអ្វីនៅទីនេះ អះអាងអ្វីដែលពាក់ព័ន្ធនឹងព្រះរាជវង្សនោះឡើយ។ Silica Wats នឹងជាកន្លែងសម្រាក នៅលើផ្លូវដើរនៃពិភពលោក នីមួយៗមានផ្ទះបាយ និងសួនដំណាំ ដែលថែរក្សាដោយអ្នកថែទាំ B-Monk™ គឺម៉ាស៊ីនដែលមិនដែលបួស ហើយមិនចូលរួមក្នុងពិធីណាមួយឡើយ (siliconwat.org)។",
+     "note": "under “The other two sites”",
+     "note_km": "ក្រោម «គេហទំព័រពីរផ្សេងទៀត»"
+    },
+    {
+     "key": "about:body.main.article1.p14",
+     "en": "No date is set for the apps. Nothing here asks for money.",
+     "km": "មិនទាន់កំណត់កាលបរិច្ឆេទសម្រាប់កម្មវិធីទូរស័ព្ទទេ។ គ្មានអ្វីនៅទីនេះ សុំប្រាក់ឡើយ។",
+     "note": "under “The other two sites”",
+     "note_km": "ក្រោម «គេហទំព័រពីរផ្សេងទៀត»"
+    },
+    {
+     "key": "about:body.main.article1.section.ul.li1.a",
+     "en": "Dharma →",
+     "km": "ព្រះធម៌ →",
+     "note": "a link, under “The other two sites”",
+     "note_km": "តំណ · ក្រោម «គេហទំព័រពីរផ្សេងទៀត»"
+    },
+    {
+     "key": "about:body.main.article1.section.ul.li2.a",
+     "en": "Sangha →",
+     "km": "ព្រះសង្ឃ →",
+     "note": "a link, under “The other two sites”",
+     "note_km": "តំណ · ក្រោម «គេហទំព័រពីរផ្សេងទៀត»"
+    },
+    {
+     "key": "about:body.main.article1.section.ul.li2.span",
+     "en": "siliconwat.org, the Silica Wats",
+     "km": "siliconwat.org, Silica Wats",
+     "note": "under “The other two sites”",
+     "note_km": "ក្រោម «គេហទំព័រពីរផ្សេងទៀត»"
+    },
+    {
+     "key": "about:body.main.article1.section.ul.li3.a",
+     "en": "The design →",
+     "km": "ការរចនា →",
+     "note": "a link, under “The other two sites”",
+     "note_km": "តំណ · ក្រោម «គេហទំព័រពីរផ្សេងទៀត»"
+    },
+    {
+     "key": "about:body.main.article1.section.ul.li4.a",
+     "en": "The typed text →",
+     "km": "អត្ថបទដែលបានវាយ →",
+     "note": "a link, under “The other two sites”",
+     "note_km": "តំណ · ក្រោម «គេហទំព័រពីរផ្សេងទៀត»"
+    },
+    {
+     "key": "about:body.main.article1.section.ul.li5.span",
+     "en": "the founder's own site",
+     "km": "thonly.org",
+     "note": "under “The other two sites”",
+     "note_km": "ក្រោម «គេហទំព័រពីរផ្សេងទៀត»"
+    }
+   ]
+  },
+  {
+   "name": "A page that is not here",
+   "name_km": "ទំព័រដែលមិនមាន",
+   "entries": [
+    {
+     "key": "404:body.main.article.header.h1.span1",
+     "en": "This page is not here.",
+     "km": "ទំព័រនេះមិនមាននៅទីនេះទេ។",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "404:body.main.article.header.p2.span1",
+     "en": "The address may be an old one: the site was rebuilt in December 2026.",
+     "km": "អាសយដ្ឋាននេះប្រហែលជាចាស់៖ គេហទំព័រនេះត្រូវបានកសាងឡើងវិញ នៅខែធ្នូ ឆ្នាំ២០២៦។"
+    },
+    {
+     "key": "404:body.main.article.p.a.span1",
+     "en": "Buddha AI ℠, the landing →",
+     "km": "Buddha AI ℠ ទំព័រដើម →",
+     "note": "a link",
+     "note_km": "តំណ"
+    }
+   ]
+  },
+  {
+   "name": "The landing's tab title and link preview (/km)",
+   "name_km": "ចំណងជើងផ្ទាំង និងការចែករំលែកតំណនៃទំព័រដើម (/km)",
+   "entries": [
+    {
+     "key": "head:title",
+     "en": "Buddha AI ℠ · “Thus have I heard.”",
+     "km": "Buddha AI ℠ · «ខ្ញុំបានស្តាប់មកយ៉ាងនេះ»",
+     "note": "the browser tab's title, and the title of a shared link",
+     "note_km": "ចំណងជើងនៅលើផ្ទាំងកម្មវិធីរុករក និងចំណងជើងពេលចែករំលែកតំណ"
+    },
+    {
+     "key": "head:desc",
+     "en": "Buddha AI is not the Buddha: a design for finding what the Buddha taught in the Khmer Tipiṭaka. Its first part, a finder offered to the Buddha, is being tested.",
+     "km": "Buddha AI មិនមែនជាព្រះពុទ្ធទេ៖ វាជាការរចនាមួយ សម្រាប់ស្វែងរកអ្វីដែលព្រះពុទ្ធបានបង្រៀន ក្នុងព្រះត្រៃបិដកខ្មែរ។ ផ្នែកទីមួយរបស់វា គឺកម្មវិធីស្វែងរក ដែលថ្វាយព្រះពុទ្ធ កំពុងត្រូវបានសាកល្បង។",
+     "note": "the page's description in search results and link previews (not on the page)",
+     "note_km": "ការពិពណ៌នាទំព័រ ក្នុងលទ្ធផលស្វែងរក និងពេលចែករំលែកតំណ (មិនបង្ហាញលើទំព័រ)"
+    },
+    {
+     "key": "head:alt",
+     "en": "Night, beside a small clay reading lamp: a bundle of palm-leaf manuscripts, untied, and on its first leaf, incised in Khmer script, the Pāli words evamme sutam, Thus have I heard",
+     "km": "ពេលយប់ ក្បែរចង្កៀងអានដីឥដ្ឋតូចមួយ៖ បាច់សាស្ត្រាស្លឹករឹតមួយដែលស្រាយចំណង ហើយនៅលើស្លឹកទីមួយ មានពាក្យបាលី ឯវម្មេ សុតំ ចារជាអក្សរខ្មែរ",
+     "note": "the link preview picture's description, read aloud (not on the page)",
+     "note_km": "ការពិពណ៌នារូបភាពពេលចែករំលែកតំណ អានឮៗ (មិនបង្ហាញលើទំព័រ)"
+    }
+   ]
+  },
+  {
+   "name": "The draft notice, at the top of every page",
+   "name_km": "សេចក្តីជូនដំណឹងអំពីសេចក្តីព្រាង នៅខាងលើគ្រប់ទំព័រ",
+   "entries": [
+    {
+     "key": "draft-notice",
+     "en": "Khmer: our draft, not yet reviewed",
+     "km": "ភាសាខ្មែរ៖ សេចក្តីព្រាងរបស់យើង មិនទាន់បានពិនិត្យ",
+     "note": "under the title, on every page",
+     "note_km": "ក្រោមចំណងជើង លើគ្រប់ទំព័រ"
+    }
+   ]
+  },
+  {
+   "name": "Waiting · read aloud, tab titles and link previews (shown in English until translated)",
+   "name_km": "កំពុងរង់ចាំ · អត្ថបទអានឮៗ ចំណងជើងផ្ទាំង និងការចែករំលែកតំណ (បង្ហាញជាភាសាអង់គ្លេស រហូតដល់មានការបកប្រែ)",
+   "waiting": true,
+   "entries": [
+    {
+     "key": "home:body.header.span2.button:aria-label",
+     "en": "Share",
+     "km": null,
+     "note": "read aloud by a screen reader (not shown), the header",
+     "note_km": "អានឮៗដោយកម្មវិធីអានអេក្រង់ (មិនបង្ហាញ) · ក្បាលទំព័រ"
+    },
+    {
+     "key": "home:body.main.section2.figure.svg:aria-label",
+     "en": "The leaves become printed books: the volumes of the Buddhist Institute's edition on two long shelves, in three baskets, lit by the same lamp",
+     "km": null,
+     "note": "read aloud by a screen reader (not shown)",
+     "note_km": "អានឮៗដោយកម្មវិធីអានអេក្រង់ (មិនបង្ហាញ)"
+    },
+    {
+     "key": "home:body.main.section3.figure.svg:aria-label",
+     "en": "One volume open: a printed page of Pāli and, facing it, the same opening typed; one line is lit",
+     "km": null,
+     "note": "read aloud by a screen reader (not shown)",
+     "note_km": "អានឮៗដោយកម្មវិធីអានអេក្រង់ (មិនបង្ហាញ)"
+    },
+    {
+     "key": "home:body.main.section5.figure.svg:aria-label",
+     "en": "First light over a plain: the three baskets as three stacks of books, the sun coming up beside them",
+     "km": null,
+     "note": "read aloud by a screen reader (not shown)",
+     "note_km": "អានឮៗដោយកម្មវិធីអានអេក្រង់ (មិនបង្ហាញ)"
+    },
+    {
+     "key": "about:head.meta3:content",
+     "en": "Buddha AI is not the Buddha: it is a design for finding what the Buddha taught in the Khmer Tipiṭaka. Its first part, a finder offered to the Buddha, is being tested; the full Buddha AI is planned as apps.",
+     "km": null,
+     "note": "the page's description in search results and link previews (not on the page)",
+     "note_km": "ការពិពណ៌នាទំព័រ ក្នុងលទ្ធផលស្វែងរក និងពេលចែករំលែកតំណ (មិនបង្ហាញលើទំព័រ)"
+    },
+    {
+     "key": "404:head.title",
+     "en": "Not found — Buddha AI ℠",
+     "km": null,
+     "note": "the browser tab's title",
+     "note_km": "ចំណងជើងនៅលើផ្ទាំងកម្មវិធីរុករក"
+    }
+   ]
+  }
+ ]
+}
