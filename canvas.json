@@ -7,6 +7,10 @@
   {
    "id": "finder",
    "name": "buddha.siliconwat.com · the finder"
+  },
+  {
+   "id": "chat",
+   "name": "mcp.siliconwat.com · screens in an AI assistant’s chat"
   }
  ],
  "artboards": [
@@ -306,6 +310,222 @@
    "h": 1217,
    "x": 3190,
    "y": 3776
+  },
+  {
+   "file": "C1.html",
+   "page": "chat",
+   "title": "1 · Results, in the chat, English, phone",
+   "w": 390,
+   "h": 925,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "C2.html",
+   "page": "chat",
+   "title": "2 · Results, full screen, one basket, English, phone",
+   "w": 390,
+   "h": 1449,
+   "x": 470,
+   "y": 0
+  },
+  {
+   "file": "C3.html",
+   "page": "chat",
+   "title": "3 · A page, in the chat, English, phone",
+   "w": 390,
+   "h": 844,
+   "x": 940,
+   "y": 0
+  },
+  {
+   "file": "C4.html",
+   "page": "chat",
+   "title": "4 · The whole page, full screen, English, phone",
+   "w": 390,
+   "h": 1204,
+   "x": 1410,
+   "y": 0
+  },
+  {
+   "file": "C5.html",
+   "page": "chat",
+   "title": "5 · Go to a page, English, phone",
+   "w": 390,
+   "h": 1442,
+   "x": 1880,
+   "y": 0
+  },
+  {
+   "file": "C6.html",
+   "page": "chat",
+   "title": "6 · A quote checked, in the chat, English, phone",
+   "w": 390,
+   "h": 855,
+   "x": 2350,
+   "y": 0
+  },
+  {
+   "file": "C7.html",
+   "page": "chat",
+   "title": "7 · The facing Pāli, with the edition’s footnote, English, phone",
+   "w": 390,
+   "h": 972,
+   "x": 2820,
+   "y": 0
+  },
+  {
+   "file": "C8.html",
+   "page": "chat",
+   "title": "8 · A page whose Pāli is not typed yet, English, phone",
+   "w": 390,
+   "h": 844,
+   "x": 3290,
+   "y": 0
+  },
+  {
+   "file": "C9.html",
+   "page": "chat",
+   "title": "9 · Words on no typed page, English, phone",
+   "w": 390,
+   "h": 844,
+   "x": 3760,
+   "y": 0
+  },
+  {
+   "file": "C10.html",
+   "page": "chat",
+   "title": "10 · The same screen as a web page, English, phone",
+   "w": 390,
+   "h": 1282,
+   "x": 4230,
+   "y": 0
+  },
+  {
+   "file": "C1Km.html",
+   "page": "chat",
+   "title": "1 · Results, in the chat, Khmer, phone",
+   "w": 390,
+   "h": 1007,
+   "x": 0,
+   "y": 1609
+  },
+  {
+   "file": "C2Km.html",
+   "page": "chat",
+   "title": "2 · Results, full screen, one basket, Khmer, phone",
+   "w": 390,
+   "h": 1580,
+   "x": 470,
+   "y": 1609
+  },
+  {
+   "file": "C3Km.html",
+   "page": "chat",
+   "title": "3 · A page, in the chat, Khmer, phone",
+   "w": 390,
+   "h": 867,
+   "x": 940,
+   "y": 1609
+  },
+  {
+   "file": "C4Km.html",
+   "page": "chat",
+   "title": "4 · The whole page, full screen, Khmer, phone",
+   "w": 390,
+   "h": 1243,
+   "x": 1410,
+   "y": 1609
+  },
+  {
+   "file": "C5Km.html",
+   "page": "chat",
+   "title": "5 · Go to a page, Khmer, phone",
+   "w": 390,
+   "h": 1493,
+   "x": 1880,
+   "y": 1609
+  },
+  {
+   "file": "C6Km.html",
+   "page": "chat",
+   "title": "6 · A quote checked, in the chat, Khmer, phone",
+   "w": 390,
+   "h": 931,
+   "x": 2350,
+   "y": 1609
+  },
+  {
+   "file": "C7Km.html",
+   "page": "chat",
+   "title": "7 · The facing Pāli, with the edition’s footnote, Khmer, phone",
+   "w": 390,
+   "h": 1011,
+   "x": 2820,
+   "y": 1609
+  },
+  {
+   "file": "C8Km.html",
+   "page": "chat",
+   "title": "8 · A page whose Pāli is not typed yet, Khmer, phone",
+   "w": 390,
+   "h": 930,
+   "x": 3290,
+   "y": 1609
+  },
+  {
+   "file": "C9Km.html",
+   "page": "chat",
+   "title": "9 · Words on no typed page, Khmer, phone",
+   "w": 390,
+   "h": 844,
+   "x": 3760,
+   "y": 1609
+  },
+  {
+   "file": "C10Km.html",
+   "page": "chat",
+   "title": "10 · The same screen as a web page, Khmer, phone",
+   "w": 390,
+   "h": 1321,
+   "x": 4230,
+   "y": 1609
+  },
+  {
+   "file": "CD1.html",
+   "page": "chat",
+   "title": "A page in the chat, English, computer",
+   "w": 1280,
+   "h": 1351,
+   "x": 0,
+   "y": 3349
+  },
+  {
+   "file": "CD2.html",
+   "page": "chat",
+   "title": "The same screen as a web page, English, computer",
+   "w": 1280,
+   "h": 913,
+   "x": 1360,
+   "y": 3349
+  },
+  {
+   "file": "C1Dark.html",
+   "page": "chat",
+   "title": "Results, dark, English, phone",
+   "w": 390,
+   "h": 925,
+   "x": 2720,
+   "y": 3349
+  },
+  {
+   "file": "C4Dark.html",
+   "page": "chat",
+   "title": "The whole page, dark, English, phone",
+   "w": 390,
+   "h": 1204,
+   "x": 3190,
+   "y": 3349
   }
  ],
  "annotations": [],

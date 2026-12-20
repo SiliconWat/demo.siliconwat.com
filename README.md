@@ -1,6 +1,18 @@
 # demo.siliconwat.com
 
-Two surfaces' drawings, one tab each on the wall:
+Three surfaces' drawings, one tab each on the wall:
+
+**The chat screens** (tab *screens in an AI assistant's chat*, `pick-chat.py` + `build-chat.py`, 2026-12-19): what the Khmer Tipiṭaka
+server at `mcp.siliconwat.com` can show inside a person's own AI assistant. Two screens, results and a page, each on a phone in English
+and Khmer, in the chat and full screen, with a web page from the same file for people with no assistant; two computer screens and a dark
+pass.
+- **Real:** every line of the canon and every count, cut from the pinned release by `pick-chat.py`, which checks its count against the
+  server's own. A mark sits only on words the server located: nothing lines up the Pāli with the Khmer.
+- **Made up:** the people's messages. The assistant is never named and its words are gray lines.
+- **Left out on purpose:** inside the chat, the share button and the theme switch (the assistant's app has both jobs); everywhere, a visit
+  count (the page's address names what is being read).
+- The boards load no font: the real screen may load nothing from outside, so they show the reader's own.
+- Rebuild: `python3 pick-chat.py && python3 build-chat.py && python3 measure.py && python3 build-chat.py`, then the index and the wall.
 
 **The `siliconwat.com` landing** (tab *the landing*, `build-landing.py`, 2026-12-02): *Thus have I heard*, the teaching passed on, as
 four steps of one scroll. A bundle of palm-leaf manuscripts untied beside a clay reading lamp, its first leaf incised with the Pāli words that
@@ -65,7 +77,7 @@ python3 build-og.py && python3 build-icons.py     # the link-preview card, the i
 node scripts/check-brand.mjs       # the vendored brand layer still matches brand.lock
 ```
 
-⛔ Never hand-edit a generated file (`*.html`, `board.css`, `landing.css`, `canvas.json`, `heights.json`, the icons, `og.png`, `og-finder.png`,
+⛔ Never hand-edit a generated file (`*.html`, `board.css`, `chat.css`, `chat-passages.json`, `landing.css`, `canvas.json`, `heights.json`, the icons, `og.png`, `og-finder.png`,
 `og-landing.png`, `landing-scene.js`).
 
 ## What the build refuses
