@@ -1,0 +1,107 @@
+{
+ "$comment": "What makes this demo site itself. The template is kit/ (a copy of brand.333.eco/demo/).",
+ "host": "demo.siliconwat.com",
+ "name": "siliconwat.com",
+ "body": "siliconwat",
+ "accent": [
+  "#c2410c",
+  "#fdba74"
+ ],
+ "canvases": [
+  {}
+ ],
+ "hero": {
+  "pins": [
+   "L1.html",
+   "S2.html",
+   "L2.html",
+   "C1.html",
+   "L4.html"
+  ],
+  "lede": {
+   "en": "Thus have I heard: the teaching passed on, from palm leaf to printed volume to typed page, and a finder for it. Buddha AI is not the Buddha.",
+   "km": "ខ្ញុំបានស្តាប់មកយ៉ាងនេះ៖ ព្រះធម៌ដែលបានបន្តមក ពីស្លឹករឹត ដល់សៀវភៅបោះពុម្ព ដល់ទំព័រវាយអក្សរ និងកន្លែងស្វែងរក។ Buddha AI មិនមែនជាព្រះពុទ្ធទេ។"
+  }
+ },
+ "og": {
+  "title": "siliconwat.com: drawings",
+  "description": "The landing, a finder for the Khmer Tipiṭaka, and its pages inside an AI assistant's chat. Drawings in English and Khmer: they search and charge nothing.",
+  "alt": "A woman draws a phone screen at a table. Drawings of siliconwat.com screens hang from a line on the wall above her."
+ },
+ "start": {
+  "href": "landing.html",
+  "name": {
+   "en": "The landing, working",
+   "km": "ទំព័រមុខ ដែលដំណើរការ"
+  },
+  "say": {
+   "en": "Scroll through it in 3D, in English or Khmer. A prototype: it charges nobody.",
+   "km": "រំកិលមើលវាជា 3D ជាភាសាអង់គ្លេស ឬភាសាខ្មែរ។ ជាគំរូសាកល្បង វាមិនគិតប្រាក់ពីនរណាទេ។"
+  }
+ },
+ "groups": [
+  {
+   "id": "landing",
+   "pages": [
+    "landing"
+   ],
+   "name": {
+    "en": "siliconwat.com",
+    "km": "siliconwat.com"
+   },
+   "say": {
+    "en": "The landing: a palm-leaf bundle by lamplight, the printed volumes, the typed page, and first light.",
+    "km": "ទំព័រមុខ៖ គម្ពីរស្លឹករឹតក្រោមពន្លឺចង្កៀង សៀវភៅបោះពុម្ព ទំព័រវាយអក្សរ និងពន្លឺព្រលឹម។"
+   }
+  },
+  {
+   "id": "finder",
+   "pages": [
+    "finder"
+   ],
+   "name": {
+    "en": "buddha.siliconwat.com",
+    "km": "buddha.siliconwat.com"
+   },
+   "say": {
+    "en": "The finder: ask in your own words, and see the typed pages of the Buddhist Institute's edition that may answer. It writes no answers of its own.",
+    "km": "កន្លែងស្វែងរក៖ សួរតាមពាក្យរបស់អ្នក ហើយឃើញទំព័រវាយអក្សរនៃការបោះពុម្ពរបស់ពុទ្ធសាសនបណ្ឌិត្យ ដែលអាចឆ្លើយបាន។ វាមិនសរសេរចម្លើយដោយខ្លួនឯងទេ។"
+   },
+   "links": [
+    {
+     "href": "finder.html",
+     "name": {
+      "en": "Try the finder",
+      "km": "សាកល្បងកន្លែងស្វែងរក"
+     },
+     "say": {
+      "en": "Ask, see the pages, open one, switch to the Pāli. One fixed example; it searches nothing.",
+      "km": "សួរ មើលទំព័រ បើកទំព័រមួយ ប្តូរទៅភាសាបាលី។ មានឧទាហរណ៍តែមួយ វាមិនស្វែងរកពិតទេ។"
+     }
+    }
+   ]
+  },
+  {
+   "id": "chat",
+   "pages": [
+    "chat"
+   ],
+   "name": {
+    "en": "mcp.siliconwat.com",
+    "km": "mcp.siliconwat.com"
+   },
+   "say": {
+    "en": "The same typed pages, inside the AI assistant a person already uses.",
+    "km": "ទំព័រវាយអក្សរដដែល ក្នុងជំនួយការ AI ដែលមនុស្សប្រើរួចហើយ។"
+   }
+  }
+ ],
+ "small": {
+  "en": "Buddha AI is not the Buddha. These are drawings and prototypes: they search nothing and charge nothing. The passages are real; the questions, counts and messages around them are made up. The small icon on these screens is an old placeholder. The Khmer is our own placeholder until a native reader approves it. Hidden from search by named crawler; shareable by link. This site counts visits without cookies.",
+  "km": "Buddha AI មិនមែនជាព្រះពុទ្ធទេ។ ទាំងនេះជាគំនូរ និងគំរូសាកល្បង៖ វាមិនស្វែងរក និងមិនគិតប្រាក់ឡើយ។ អត្ថបទព្រះត្រៃបិដកជាអត្ថបទពិត ឯសំណួរ ចំនួន និងសារនៅជុំវិញ គ្រាន់តែប្រឌិត។ រូបតំណាងតូចនៅលើអេក្រង់ទាំងនេះ ជារូបបណ្តោះអាសន្នចាស់។ ភាសាខ្មែរនេះជាសេចក្តីព្រាងរបស់យើង រង់ចាំការពិនិត្យពីអ្នកភាសាខ្មែរ។ ទំព័រនេះមិនបង្ហាញក្នុងម៉ាស៊ីនស្វែងរកទេ តែអាចចែករំលែកតាមតំណបាន។ ទំព័រនេះរាប់ចំនួនអ្នកមកមើលដោយមិនប្រើខូគី។"
+ },
+ "media": {
+  "register": "M-0097",
+  "credit": "Silicon Wat ℠"
+ }
+}

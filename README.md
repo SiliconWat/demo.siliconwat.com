@@ -72,8 +72,8 @@ python3 build-boards.py            # the boards + board.css + canvas.json, from 
 python3 measure.py                 # each board's real height → heights.json
 python3 build-boards.py            # again, so canvas.json carries the measured heights
 python3 build-walk.py              # the walkthrough, from the same screens
-python3 build-index.py && python3 build-wall.py   # the front door and the wall, generated from canvas.json
-python3 build-og.py && python3 build-icons.py     # the link-preview card, the icons, the manifest
+node kit/shots.mjs                 # covers, both front pages, the wall and the link-preview card
+python3 kit/check.py               # the template is the released one, untouched
 node scripts/check-brand.mjs       # the vendored brand layer still matches brand.lock
 ```
 
@@ -87,3 +87,7 @@ vendor named, the heart, any line that puts words in the Buddha's mouth, and a h
 
 These are drawings. They search nothing and charge nothing. Hidden from search by named crawler, shareable by link; there is
 deliberately no `robots.txt` (a disallow would break link previews). Visits are counted without cookies.
+
+## The front page and the wall (2026-12-25)
+
+They come from the template every demo site shares: `kit/` is a copy of `brand.333.eco/demo/`, never edited here. This site's own words, colors and groups are in `demo.json`. After any change: `node kit/shots.mjs`, then `python3 kit/check.py`. The drawings themselves are not touched by it: they are dated records.
